@@ -745,10 +745,10 @@ Só `src/decoration.c`:
 - [x] Fase 4: encolher o `SaveBlock1` (build, testes de tamanho do save, teste no emulador, commit)
 - [x] Fase 5: o Trader só oferece bonecos e almofadas (build, `make check`, commit; Trader não testado no emulador)
 - [x] Fase 6: menu de decoração só com DOLL e CUSHION (build, teste no emulador, commit; falta o passo 7, do Trader)
-- [x] Fase 7: vendedor de Slateport vende berries (commit; build e teste não confirmados)
-- [x] Fase 8: Glass Workshop com preços / 5 e orbs (commit; build e teste não confirmados)
+- [x] Fase 7: vendedor de Slateport vende berries (commit, testado pelo usuário)
+- [x] Fase 8: Glass Workshop com preços / 5 e orbs (commit, testado pelo usuário)
 - [x] Fase 9: curador do museu dá o SHINY CHARM (commit; usuário disse "tudo certo", roteiro não detalhado)
-- [x] Fase 10: encontros das grottos por tipo de entrada (build ok, commit; `make check` e emulador não confirmados)
+- [x] Fase 10: encontros das grottos por tipo de entrada (build, `make check`, commit; emulador não confirmado)
 - [ ] Merge na `master`
 
 - 2026-11-17: levantamento escrito (4 frentes: entrada, dependentes, encontro, decoração). Só leitura de código, nada
@@ -837,6 +837,14 @@ Só `src/decoration.c`:
   nem `VAR_0x8009`.
 - 2026-11-27: usuário pediu o commit da fase 8; commitada em `5093c2c7f3`. O usuário não disse se buildou ou testou, então
   o roteiro "Como testar → Fase 8" continua em aberto.
+- 2026-11-28: usuário informou que testou a fase 7 (berries de Slateport) e a fase 8 (Glass Workshop). Os passos
+  feitos não foram detalhados.
+- 2026-11-28: fase 10 — `make check` passou (rodado pelo usuário). **Ainda não testada no emulador** ("Como testar →
+  Fase 10").
+- 2026-11-28: usuário reorganizou no Porymap as tabelas de grotto das rotas 110, 111, 113, 114, 115 e 116 (caverna e
+  árvore); commitado em `4c400c0e50`. Conferido por script: nenhuma tabela sumiu, todas continuam com 3 slots, níveis
+  mínimos não passam dos máximos e todas as espécies existem. **Não compilado por mim.** Ficaram fora do commit as
+  mudanças do Porymap em 11 `map.json` (só move o campo `"region"` para o fim do arquivo).
 
 ## Pendências
 
