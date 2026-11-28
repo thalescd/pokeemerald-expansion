@@ -1001,6 +1001,9 @@ static const u16 sCuboneEggMoveLearnset[] = {
     MOVE_ENDURE,
     MOVE_CHIP_AWAY,
     MOVE_CURSE,
+    MOVE_SHADOW_SNEAK,
+    MOVE_WOOD_HAMMER,
+    MOVE_ICE_HAMMER,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_CUBONE
@@ -1164,11 +1167,9 @@ static const u16 sHorseaEggMoveLearnset[] = {
     MOVE_SPLASH,
     MOVE_DRAGON_RAGE,
     MOVE_DRAGON_BREATH,
-    MOVE_SIGNAL_BEAM,
     MOVE_RAZOR_WIND,
     MOVE_MUDDY_WATER,
     MOVE_WATER_PULSE,
-    MOVE_CLEAR_SMOG,
     MOVE_OUTRAGE,
     MOVE_UNAVAILABLE,
 };
