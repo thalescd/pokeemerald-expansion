@@ -1035,7 +1035,7 @@ SINGLE_BATTLE_TEST("Z-Move: Z-SleepTalk triggers the z-move of the randomly chos
     PARAMETRIZE { move = MOVE_POISON_TAIL; type = TYPE_POISON; }
     PARAMETRIZE { move = MOVE_EARTHQUAKE; type = TYPE_GROUND; }
     PARAMETRIZE { move = MOVE_ROCK_SLIDE; type = TYPE_ROCK; }
-    PARAMETRIZE { move = MOVE_TWINEEDLE; type = TYPE_BUG; }
+    PARAMETRIZE { move = MOVE_X_SCISSOR; type = TYPE_BUG; }
     PARAMETRIZE { move = MOVE_LICK; type = TYPE_GHOST; }
     PARAMETRIZE { move = MOVE_STEEL_WING; type = TYPE_STEEL; }
     PARAMETRIZE { move = MOVE_FLAMETHROWER; type = TYPE_FIRE; }
