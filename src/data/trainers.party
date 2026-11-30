@@ -5025,7 +5025,7 @@ Double Battle: No
 AI: Smart Trainer
 
 Pawmo @ Salac Berry
-Ability: Iron Fist
+Ability: Natural Cure
 Level: 19
 Adamant Nature
 - Spark
@@ -5040,15 +5040,6 @@ Adamant Nature
 - Fire Punch
 - Mach Punch
 - Retaliate
-- Bulk Up
-
-Scraggy @ Berry Juice
-Ability: Shed Skin
-Level: 20
-Careful Nature
-- Knock Off
-- Brick Break
-- Counter
 - Bulk Up
 
 Qwilfish @ Black Sludge
@@ -5115,16 +5106,6 @@ Adamant Nature
 - Acrobatics
 - U-turn
 - Roost
-
-Lanturn @ Wiki Berry
-Ability: Water Absorb
-Level: 28
-Modest Nature
-IVs: 0 Atk
-- Bubble Beam
-- Discharge
-- Ice Beam
-- Thunder Wave
 
 Manectric @ Expert Belt
 Ability: Intimidate
@@ -5276,15 +5257,6 @@ Music: Female
 Double Battle: No
 AI: Smart Trainer
 
-Pidgeot @ Life Orb
-Ability: No Guard
-Level: 53
-Timid Nature
-- Hurricane
-- Heat Wave
-- Sandsear Storm
-- U-turn
-
 Kilowattrel @ Heavy-Duty Boots
 Ability: Volt Absorb
 Level: 53
@@ -5294,13 +5266,22 @@ Modest Nature
 - U-turn
 - Roost
 
+Pidgeot @ Expert Belt
+Ability: No Guard
+Level: 53
+Timid Nature
+- Hurricane
+- Heat Wave
+- Sandsear Storm
+- U-turn
+
 Sirfetch’d @ Leek
 Ability: Scrappy
 Level: 52
 Jolly Nature
+- Meteor Assault
 - Brave Bird
 - Leaf Blade
-- Close Combat
 - Behemoth Blade
 
 Empoleon @ Shuca Berry

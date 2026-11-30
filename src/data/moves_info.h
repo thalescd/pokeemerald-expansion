@@ -22257,6 +22257,31 @@ const struct MoveInfo gMovesInfo[MOVES_COUNT_ALL] =
         .battleAnimScript = gBattleAnimMove_Reforge,
     },
 
+    [MOVE_WILDFIRE] =
+    {
+        .name = COMPOUND_STRING("Wildfire"),
+        .description = COMPOUND_STRING(
+            "Engulfs the foe in flames.\n"
+            "Turns the sunlight harsh."),
+        .effect = EFFECT_HIT,
+        .power = 90,
+        .type = TYPE_FIRE,
+        .accuracy = 95,
+        .pp = 5,
+        .target = TARGET_SELECTED,
+        .priority = 0,
+        .category = DAMAGE_CATEGORY_SPECIAL,
+        .additionalEffects = ADDITIONAL_EFFECTS({
+            .moveEffect = MOVE_EFFECT_SUN,
+            .chance = 100,
+        }),
+        .contestEffect = CONTEST_EFFECT_HIGHLY_APPEALING,
+        .contestCategory = CONTEST_CATEGORY_BEAUTY,
+        .contestComboStarterId = 0,
+        .contestComboMoves = {COMBO_STARTER_SUNNY_DAY},
+        .battleAnimScript = gBattleAnimMove_Wildfire,
+    },
+
     // Z-Moves
     [MOVE_BREAKNECK_BLITZ] =
     {
