@@ -912,6 +912,7 @@ enum __attribute__((packed)) Move
     MOVE_CRAGFANG,
     MOVE_ZONE_SHIFT,
     MOVE_REFORGE,
+    MOVE_WILDFIRE,
     MOVES_COUNT_CUSTOM,
 
     MOVES_COUNT = MOVES_COUNT_CUSTOM,

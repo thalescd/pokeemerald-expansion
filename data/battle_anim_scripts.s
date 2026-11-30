@@ -16798,6 +16798,10 @@ gBattleAnimMove_Reforge::
 	waitforvisualfinish
 	end
 
+@ G-Max Wildfire without the Dynamax growth.
+gBattleAnimMove_Wildfire::
+	goto gBattleAnimMove_BlastBurn
+
 @ Supersonic Skystrike without its charge-up intro: the user takes off immediately.
 gBattleAnimMove_SupersonicDive::
 	createvisualtask AnimTask_AllBattlersInvisibleExceptAttackerAndTarget, 10
