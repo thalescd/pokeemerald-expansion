@@ -5328,6 +5328,7 @@ static const u16 sNoibatEggMoveLearnset[] = {
     MOVE_SNATCH,
     MOVE_OUTRAGE,
     MOVE_TAILWIND,
+    MOVE_OMINOUS_WIND,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_NOIBAT
