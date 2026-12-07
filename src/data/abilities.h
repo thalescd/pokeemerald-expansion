@@ -395,7 +395,7 @@ const struct AbilityInfo gAbilitiesInfo[ABILITIES_COUNT] =
     [ABILITY_KEEN_EYE] =
     {
         .name = _("Keen Eye"),
-        .description = COMPOUND_STRING("Accuracy can't be lowered."),
+        .description = COMPOUND_STRING("Accuracy can't be lowered.\nSees through fog."),
         .aiRating = 1,
         .breakable = TRUE,
     },

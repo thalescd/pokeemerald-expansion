@@ -10677,8 +10677,8 @@ u32 GetTotalAccuracy(struct BattleCalcValues *cv, u32 weather)
     if (B_AFFECTION_MECHANICS == TRUE && GetBattlerAffectionHearts(battlerDef) == AFFECTION_FIVE_HEARTS)
         calc = (calc * 90) / 100;
 
-    if (weather & B_WEATHER_FOG)
-        calc = (calc * 60) / 100; // modified by 3/5
+    if (weather & B_WEATHER_FOG && cv->abilities[battlerAtk] != ABILITY_KEEN_EYE)
+        calc = (calc * 60) / 100; // modified by 3/5, Keen Eye sees through fog
 
     return calc;
 }
