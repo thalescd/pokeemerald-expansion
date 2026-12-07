@@ -1699,12 +1699,12 @@
               {
                 "min_level": 11,
                 "max_level": 13,
-                "species": "SPECIES_KLINK"
+                "species": "SPECIES_ROCKRUFF_OWN_TEMPO"
               },
               {
                 "min_level": 11,
                 "max_level": 13,
-                "species": "SPECIES_SMOOCHUM"
+                "species": "SPECIES_KLINK"
               }
             ]
           }

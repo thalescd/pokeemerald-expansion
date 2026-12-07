@@ -5442,6 +5442,8 @@ static const u16 sRockruffEggMoveLearnset[] = {
     MOVE_THUNDER_FANG,
     MOVE_SUCKER_PUNCH,
     MOVE_THRASH,
+    MOVE_COUNTER,
+    MOVE_ACCELEROCK,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_ROCKRUFF
