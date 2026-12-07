@@ -125,6 +125,12 @@ em `secretBases[20]`), que pode ir para conteúdo mais importante. As grottos cu
 - 2026-11-27: levantamento da fase 10 aprovado como estava.
 - 2026-11-27: os dois orbs custam 500 de cinza cada (não 1200/1600). O resto do levantamento da fase 8 foi aprovado como
   estava: TOXIC no lugar da CHAIR, FLAME no da DESK, o ramo de decoração sai e nenhuma fala muda.
+- 2026-12-06: as tabelas de grotto das rotas que faltam (118, 119, 120, 121, 123, 125, 127) o usuário vai organizando
+  com o tempo, por conta própria.
+- 2026-12-07: o teste do Trader de Mauville fica pendente e sai deste plano: o usuário vai mudar os velhos de Mauville
+  num plano próprio (ideia em discussão: os 5 velhos fixos, cada um num NPC). Não bloqueia o merge.
+- 2026-12-07: a ideia do NPC da hidden ability que dá uma Ability Capsule (Pendências desde 2026-11-18) foi descartada
+  pelo usuário. O levantamento antigo continua no histórico do plano (commit `3ed8ae1282`).
 
 ## Levantamento
 
@@ -747,8 +753,8 @@ Só `src/decoration.c`:
 - [x] Fase 6: menu de decoração só com DOLL e CUSHION (build, teste no emulador, commit; falta o passo 7, do Trader)
 - [x] Fase 7: vendedor de Slateport vende berries (commit, testado pelo usuário)
 - [x] Fase 8: Glass Workshop com preços / 5 e orbs (commit, testado pelo usuário)
-- [x] Fase 9: curador do museu dá o SHINY CHARM (commit; usuário disse "tudo certo", roteiro não detalhado)
-- [x] Fase 10: encontros das grottos por tipo de entrada (build, `make check`, commit; emulador não confirmado)
+- [x] Fase 9: curador do museu dá o SHINY CHARM (commit, evento testado no emulador com atalho de debug)
+- [x] Fase 10: encontros das grottos por tipo de entrada (build, `make check`, commit, teste no emulador)
 - [ ] Merge na `master`
 
 - 2026-11-17: levantamento escrito (4 frentes: entrada, dependentes, encontro, decoração). Só leitura de código, nada
@@ -845,15 +851,21 @@ Só `src/decoration.c`:
   árvore); commitado em `4c400c0e50`. Conferido por script: nenhuma tabela sumiu, todas continuam com 3 slots, níveis
   mínimos não passam dos máximos e todas as espécies existem. **Não compilado por mim.** Ficaram fora do commit as
   mudanças do Porymap em 11 `map.json` (só move o campo `"region"` para o fim do arquivo).
+- 2026-12-06: usuário informou que a fase 10 foi testada inteira no emulador e que a TV de casa (passo 4 da fase 4)
+  parece ok. As duas saem das Pendências.
+- 2026-12-06: para testar a fase 9 sem concursos, `Debug_EventScript_Script_1` (`data/scripts/debug.inc`) passou a fazer
+  `lockall` + `goto LilycoveCity_LilycoveMuseum_2F_EventScript_ThankPlayer`. Mudança temporária, fora de commit; o
+  usuário pediu para desfazer depois do teste e antes do merge. **Não compilado e não testado.**
+- 2026-12-06: usuário testou o evento do SHINY CHARM com o atalho (fase 9 confirmada no emulador). O
+  `Debug_EventScript_Script_1` voltou ao original (`release`/`end`); `git diff` do `debug.inc` vazio.
 
 ## Pendências
 
-- Trader de Mauville, nunca testado no emulador: passo 8 da fase 3, passos 1 a 5 da fase 5 e passo 7 da fase 6. Precisa
-  de um jogo novo com o ID No. terminando em 4 ou 5. Código já commitado.
-- Fase 4, testado só por cima: TV de casa (passo 4).
-- Ideia para depois (2026-11-18): NPC sempre presente que pede para ver um Pokémon com hidden ability e dá uma Ability
-  Capsule uma vez. Levantamento já feito (ver histórico do plano no commit `3ed8ae1282`): special novo em
-  `hidden_grotto.c`, flag 0x10C, textos propostos. Faltaria escolher onde ele fica, já que o Trader não sai.
+- Trader de Mauville, nunca testado no emulador: passo 8 da fase 3, passos 1 a 5 da fase 5 e passo 7 da fase 6. Código
+  já commitado. Decisão de 2026-12-07: fica pendente; o usuário vai mudar os velhos de Mauville num outro plano, e o
+  teste acontece lá. Não bloqueia o merge desta branch. Para testar sem jogo novo: a versão do velho é gravada só no
+  jogo novo (`SetMauvilleOldMan`), então trocar o ID pelo debug não basta; um script de debug com
+  `callnative SetMauvilleOldMan` refaz a escolha pelo ID atual.
 
 Para o usuário revisar depois (fora deste plano):
 
