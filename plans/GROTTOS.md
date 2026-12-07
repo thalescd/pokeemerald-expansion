@@ -1,7 +1,7 @@
 # Plano: GROTTOS
 
 - **Branch:** `plan/grottos`
-- **Status:** em andamento
+- **Status:** concluído
 - **Criado em:** 2026-11-17
 - **Escopo (pode alterar):** o sistema de secret base inteiro (código, scripts, mapas interiores e tudo que o consome:
   TV, record mixing, batalhas, PC etc.); o sistema de decoração, reduzido ao quarto do jogador; o layout do
@@ -755,7 +755,7 @@ Só `src/decoration.c`:
 - [x] Fase 8: Glass Workshop com preços / 5 e orbs (commit, testado pelo usuário)
 - [x] Fase 9: curador do museu dá o SHINY CHARM (commit, evento testado no emulador com atalho de debug)
 - [x] Fase 10: encontros das grottos por tipo de entrada (build, `make check`, commit, teste no emulador)
-- [ ] Merge na `master`
+- [x] Merge na `master` (2026-12-07, build e `make check` passaram antes)
 
 - 2026-11-17: levantamento escrito (4 frentes: entrada, dependentes, encontro, decoração). Só leitura de código, nada
   compilado. Aguardando aprovação e as decisões em Pendências.
@@ -858,6 +858,10 @@ Só `src/decoration.c`:
   usuário pediu para desfazer depois do teste e antes do merge. **Não compilado e não testado.**
 - 2026-12-06: usuário testou o evento do SHINY CHARM com o atalho (fase 9 confirmada no emulador). O
   `Debug_EventScript_Script_1` voltou ao original (`release`/`end`); `git diff` do `debug.inc` vazio.
+- 2026-12-07: plano commitado em `c94f3882aa`; `master` mesclada na branch em `f979a84cba`, sem conflito (2 commits:
+  "fidough changes" e "tabitha nerf", só `gen_x.h` e `trainers.party`).
+- 2026-12-07: `make -j20` e `make check -j20` passaram com o merge (rodados pelo usuário). Usuário pediu o merge na
+  `master`; plano concluído.
 
 ## Pendências
 
