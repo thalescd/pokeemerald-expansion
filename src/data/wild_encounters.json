@@ -73,6 +73,30 @@
               9
             ]
           }
+        },
+        {
+          "type": "grotto_cave_mons",
+          "encounter_rates": [
+            55,
+            35,
+            10
+          ]
+        },
+        {
+          "type": "grotto_tree_mons",
+          "encounter_rates": [
+            55,
+            35,
+            10
+          ]
+        },
+        {
+          "type": "grotto_shrub_mons",
+          "encounter_rates": [
+            55,
+            35,
+            10
+          ]
         }
       ],
       "encounters": [
@@ -908,6 +932,26 @@
                 "species": "SPECIES_PINCURCHIN"
               }
             ]
+          },
+          "grotto_tree_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_SHELLOS_EAST"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_CHATOT"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_PINCURCHIN"
+              }
+            ]
           }
         },
         {
@@ -1092,6 +1136,46 @@
                 "species": "SPECIES_BARBOACH"
               }
             ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 24,
+                "max_level": 27,
+                "species": "SPECIES_SANDILE"
+              },
+              {
+                "min_level": 24,
+                "max_level": 27,
+                "species": "SPECIES_YAMASK_GALAR"
+              },
+              {
+                "min_level": 24,
+                "max_level": 27,
+                "species": "SPECIES_GIBLE"
+              }
+            ]
+          },
+          "grotto_tree_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 24,
+                "max_level": 27,
+                "species": "SPECIES_SIZZLIPEDE"
+              },
+              {
+                "min_level": 24,
+                "max_level": 27,
+                "species": "SPECIES_MACHOP"
+              },
+              {
+                "min_level": 24,
+                "max_level": 27,
+                "species": "SPECIES_IMPIDIMP"
+              }
+            ]
           }
         },
         {
@@ -1258,6 +1342,26 @@
                 "min_level": 25,
                 "max_level": 28,
                 "species": "SPECIES_MINCCINO"
+              }
+            ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 25,
+                "max_level": 28,
+                "species": "SPECIES_MINCCINO"
+              },
+              {
+                "min_level": 25,
+                "max_level": 28,
+                "species": "SPECIES_SPINDA"
+              },
+              {
+                "min_level": 25,
+                "max_level": 28,
+                "species": "SPECIES_SNEASEL_HISUI"
               }
             ]
           }
@@ -1444,6 +1548,46 @@
                 "species": "SPECIES_CORSOLA_GALAR"
               }
             ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_BALTOY"
+              },
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_GLIMMET"
+              },
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_DRUDDIGON"
+              }
+            ]
+          },
+          "grotto_tree_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_CROAGUNK"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_SLOWPOKE_GALAR"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_FALINKS"
+              }
+            ]
           }
         },
         {
@@ -1541,6 +1685,26 @@
                 "min_level": 10,
                 "max_level": 12,
                 "species": "SPECIES_NINCADA"
+              }
+            ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 11,
+                "max_level": 13,
+                "species": "SPECIES_PANCHAM"
+              },
+              {
+                "min_level": 11,
+                "max_level": 13,
+                "species": "SPECIES_KLINK"
+              },
+              {
+                "min_level": 11,
+                "max_level": 13,
+                "species": "SPECIES_SMOOCHUM"
               }
             ]
           }
@@ -1879,6 +2043,46 @@
                 "min_level": 40,
                 "max_level": 45,
                 "species": "SPECIES_SHARPEDO"
+              }
+            ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 34,
+                "max_level": 37,
+                "species": "SPECIES_LINOONE_GALAR"
+              },
+              {
+                "min_level": 34,
+                "max_level": 37,
+                "species": "SPECIES_FOMANTIS"
+              },
+              {
+                "min_level": 34,
+                "max_level": 37,
+                "species": "SPECIES_ESPURR"
+              }
+            ]
+          },
+          "grotto_tree_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 34,
+                "max_level": 37,
+                "species": "SPECIES_LINOONE_GALAR"
+              },
+              {
+                "min_level": 34,
+                "max_level": 37,
+                "species": "SPECIES_FOMANTIS"
+              },
+              {
+                "min_level": 34,
+                "max_level": 37,
+                "species": "SPECIES_ESPURR"
               }
             ]
           }
@@ -3602,6 +3806,46 @@
                 "species": "SPECIES_WAILMER"
               }
             ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_SWOOBAT"
+              },
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_KLAWF"
+              },
+              {
+                "min_level": 26,
+                "max_level": 29,
+                "species": "SPECIES_RIOLU"
+              }
+            ]
+          },
+          "grotto_tree_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 31,
+                "max_level": 35,
+                "species": "SPECIES_RUFFLET"
+              },
+              {
+                "min_level": 31,
+                "max_level": 35,
+                "species": "SPECIES_JIGGLYPUFF"
+              },
+              {
+                "min_level": 32,
+                "max_level": 35,
+                "species": "SPECIES_TANGELA"
+              }
+            ]
           }
         },
         {
@@ -3825,6 +4069,66 @@
                 "species": "SPECIES_CARVANHA"
               }
             ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_STEENEE"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_ZOROARK"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_TREVENANT"
+              }
+            ]
+          },
+          "grotto_tree_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_STEENEE"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_ZOROARK"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_TREVENANT"
+              }
+            ]
+          },
+          "grotto_shrub_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_STEENEE"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_ZOROARK"
+              },
+              {
+                "min_level": 35,
+                "max_level": 39,
+                "species": "SPECIES_TREVENANT"
+              }
+            ]
           }
         },
         {
@@ -3979,6 +4283,46 @@
                 "species": "SPECIES_BARBOACH"
               }
             ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 37,
+                "max_level": 41,
+                "species": "SPECIES_TRUMBEAK"
+              },
+              {
+                "min_level": 37,
+                "max_level": 41,
+                "species": "SPECIES_TRUMBEAK"
+              },
+              {
+                "min_level": 37,
+                "max_level": 41,
+                "species": "SPECIES_MR_MIME"
+              }
+            ]
+          },
+          "grotto_shrub_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 37,
+                "max_level": 41,
+                "species": "SPECIES_TRUMBEAK"
+              },
+              {
+                "min_level": 37,
+                "max_level": 41,
+                "species": "SPECIES_TRUMBEAK"
+              },
+              {
+                "min_level": 37,
+                "max_level": 41,
+                "species": "SPECIES_MR_MIME"
+              }
+            ]
           }
         },
         {
@@ -4131,6 +4475,46 @@
                 "min_level": 40,
                 "max_level": 45,
                 "species": "SPECIES_WAILMER"
+              }
+            ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 40,
+                "max_level": 44,
+                "species": "SPECIES_SHUPPET"
+              },
+              {
+                "min_level": 40,
+                "max_level": 44,
+                "species": "SPECIES_HATTREM"
+              },
+              {
+                "min_level": 40,
+                "max_level": 44,
+                "species": "SPECIES_ELGYEM"
+              }
+            ]
+          },
+          "grotto_tree_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 40,
+                "max_level": 44,
+                "species": "SPECIES_SHUPPET"
+              },
+              {
+                "min_level": 40,
+                "max_level": 44,
+                "species": "SPECIES_HATTREM"
+              },
+              {
+                "min_level": 40,
+                "max_level": 44,
+                "species": "SPECIES_ELGYEM"
               }
             ]
           }
@@ -4374,6 +4758,26 @@
                 "min_level": 40,
                 "max_level": 45,
                 "species": "SPECIES_WAILMER"
+              }
+            ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 41,
+                "max_level": 44,
+                "species": "SPECIES_CORVISQUIRE"
+              },
+              {
+                "min_level": 41,
+                "max_level": 44,
+                "species": "SPECIES_SNOVER"
+              },
+              {
+                "min_level": 42,
+                "max_level": 45,
+                "species": "SPECIES_INDEEDEE_F"
               }
             ]
           }
@@ -5017,6 +5421,26 @@
                 "species": "SPECIES_WAILMER"
               }
             ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 35,
+                "species": "SPECIES_TENTACOOL"
+              },
+              {
+                "min_level": 10,
+                "max_level": 30,
+                "species": "SPECIES_WINGULL"
+              },
+              {
+                "min_level": 15,
+                "max_level": 25,
+                "species": "SPECIES_WINGULL"
+              }
+            ]
           }
         },
         {
@@ -5193,6 +5617,26 @@
                 "min_level": 40,
                 "max_level": 45,
                 "species": "SPECIES_WAILMER"
+              }
+            ]
+          },
+          "grotto_cave_mons": {
+            "encounter_rate": 0,
+            "mons": [
+              {
+                "min_level": 5,
+                "max_level": 35,
+                "species": "SPECIES_TENTACOOL"
+              },
+              {
+                "min_level": 10,
+                "max_level": 30,
+                "species": "SPECIES_WINGULL"
+              },
+              {
+                "min_level": 15,
+                "max_level": 25,
+                "species": "SPECIES_WINGULL"
               }
             ]
           }
