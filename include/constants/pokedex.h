@@ -1241,9 +1241,6 @@ enum NationalDexOrder
     F(SEAKING) \
     F(STARYU) \
     F(STARMIE) \
-    F(MIME_JR) \
-    F(MR_MIME) \
-    F(MR_RIME) \
     F(SCYTHER) \
     F(SCIZOR) \
     F(KLEAVOR) \
@@ -1462,8 +1459,6 @@ enum NationalDexOrder
     F(SEVIPER) \
     F(LUNATONE) \
     F(SOLROCK) \
-    F(BARBOACH) \
-    F(WHISCASH) \
     F(CORPHISH) \
     F(CRAWDAUNT) \
     F(BALTOY) \
@@ -1778,8 +1773,6 @@ enum NationalDexOrder
     F(LURANTIS) \
     F(SALANDIT) \
     F(SALAZZLE) \
-    F(STUFFUL) \
-    F(BEWEAR) \
     F(BOUNSWEET) \
     F(STEENEE) \
     F(TSAREENA) \

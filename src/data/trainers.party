@@ -1284,8 +1284,11 @@ Music: Girl
 Double Battle: No
 AI: Basic Trainer
 
-Mime Jr.
+Abra
 Level: 18
+- Fire Punch
+- Thunder Punch
+- Ice Punch
 
 Flaaffy
 Level: 18
@@ -8259,14 +8262,14 @@ IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
 - Low Kick
 - Power-Up Punch
 
-Stufful
-Ability: Fluffy
+Makuhita
+Ability: Thick Fat
 Level: 17
 IVs: 18 HP / 18 Atk / 18 Def / 18 SpA / 18 SpD / 18 Spe
-- Brutal Swing
+- Knock Off
 - Force Palm
 - Strength
-- Baby-Doll Eyes
+- Fake Out
 
 === TRAINER_CYNDY_1 ===
 Name: CYNDY
@@ -9385,7 +9388,7 @@ AI: Basic Trainer
 Dottler
 Level: 19
 
-Barboach
+Mareanie
 Level: 19
 
 Corphish
@@ -14342,7 +14345,7 @@ Level: 31
 - Acrobatics
 - Bullet Seed
 
-Bewear
+Falinks
 Level: 31
 
 === TRAINER_HAYDEN ===
@@ -14434,12 +14437,11 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-Mr. Mime-Galar
+Porygon
 Level: 33
-- Icy Wind
-- Double Kick
+- Signal Beam
 - Psybeam
-- Tickle
+- Round
 
 Skuntank
 Level: 33
@@ -14476,11 +14478,12 @@ Music: Hiker
 Double Battle: No
 AI: Basic Trainer
 
-Whiscash
+Marshtomp
 Level: 35
 - Muddy Water
 - Mud Bomb
 - Water Pulse
+- Rock Slide
 
 === TRAINER_CHARLOTTE ===
 Name: CHARLOTTE
