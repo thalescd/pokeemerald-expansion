@@ -210,5 +210,23 @@
     ],
     "EggMoves": [],
     "TutorMoves": []
+  },
+    "LYCANROC_MIDNIGHT": {
+    "LevelMoves": [],
+    "PreEvoMoves": [],
+    "TMMoves": [
+        "MOVE_ROCK_SMASH"
+    ],
+    "EggMoves": [],
+    "TutorMoves": []
+  },
+    "MAROWAK_ALOLA": {
+    "LevelMoves": [],
+    "PreEvoMoves": [],
+    "TMMoves": [
+        "MOVE_TEMPER_FLARE"
+    ],
+    "EggMoves": [],
+    "TutorMoves": []
   }
 }
