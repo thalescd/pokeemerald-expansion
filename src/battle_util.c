@@ -6782,6 +6782,11 @@ static inline u32 CalcMoveBasePowerAfterModifiers(struct DamageContext *ctx)
         if (moveType == TYPE_STEEL)
             modifier = uq4_12_multiply(modifier, UQ_4_12(1.5));
         break;
+    case ABILITY_NORMALIZE:
+        // Romhack: Normalize also boosts the ally's Normal-type moves, without changing their type
+        if (moveType == TYPE_NORMAL)
+            modifier = uq4_12_multiply(modifier, UQ_4_12(1.2));
+        break;
     default:
         break;
     }
