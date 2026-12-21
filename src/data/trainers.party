@@ -647,9 +647,13 @@ Music: Intense
 Double Battle: No
 AI: Basic Trainer
 
-Hariyama
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Sneasler
+Ability: Poison Touch
+Level: 53
+- Dire Claw
+- Brick Break
+- Fake Out
+- Detect
 
 === TRAINER_SHELLY_WEATHER_INSTITUTE ===
 Name: SHELLY
@@ -762,9 +766,12 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-Spoink
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Cursola
+Level: 53
+- Mirror coat
+- Night Shade
+- Strength Sap
+- Power Gem
 
 === TRAINER_DAISY ===
 Name: DAISY
@@ -2815,9 +2822,13 @@ Music: Suspicious
 Double Battle: No
 AI: Basic Trainer
 
-Rhyhorn
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Aggron
+Level: 53
+Ability: Sturdy
+- Metal Burst
+- Head Smash
+- Earthquake
+- Body Press
 
 === TRAINER_GRUNT_MT_CHIMNEY_1 ===
 Name: GRUNT
@@ -12837,15 +12848,25 @@ Pic: Young Couple
 Gender: Male
 Music: Girl
 Double Battle: Yes
-AI: Basic Trainer
+AI: Smart Trainer
 
-Delcatty
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Delcatty @ Covert Cloak
+Jolly Nature
+Level: 53
+Ability: Normalize
+- Fake Out
+- Encore
+- Helping Hand
+- Thunder Wave
 
-Manectric
-Level: 31
-IVs: 0 HP / 0 Atk / 0 Def / 0 SpA / 0 SpD / 0 Spe
+Ursaluna-Bloodmoon @ Silk Scarf
+Modest Nature
+Level: 53
+Ability: Mind's Eye
+- Blood Moon
+- Earth Power
+- Hyper Voice
+- Moonlight
 
 === TRAINER_LEA_AND_JED ===
 Name: LEA & JED
