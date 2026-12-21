@@ -3004,7 +3004,7 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
         .teachableLearnset = sSilicobraTeachableLearnset,
         .eggMoveLearnset = sSilicobraEggMoveLearnset,
         .evolutions = EVOLUTION({EVO_LEVEL, 36, SPECIES_SANDACONDA},
-                                {EVO_LEVEL, 0, SPECIES_SANDACONDA_GMAX, CONDITIONS({IF_HOLD_ITEM, ITEM_FLOAT_STONE})}),
+                                {EVO_LEVEL, 0, SPECIES_SANDACONDA_GMAX, CONDITIONS({IF_WEATHER, WEATHER_SANDSTORM}, {IF_HOLD_ITEM, ITEM_FLOAT_STONE})}),
     },
 
     [SPECIES_SANDACONDA] =
