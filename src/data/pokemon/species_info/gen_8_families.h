@@ -3079,10 +3079,10 @@ const struct SpeciesInfo gSpeciesInfoGen8[] =
     [SPECIES_SANDACONDA_GMAX] =
     {
         .baseHP        = 72,
-        .baseAttack    = 112,
+        .baseAttack    = 107,
         .baseDefense   = 120,
         .baseSpeed     = 76,
-        .baseSpAttack  = 70,
+        .baseSpAttack  = 65,
         .baseSpDefense = 70,
         .types = MON_TYPES(TYPE_GROUND, TYPE_FLYING),
         .catchRate = 90,
