@@ -40,6 +40,11 @@ Elite Four, recompensa do Juan, reescrita de Maxie e Archie).
 - 2026-12-28: os times ficam com o usuário, que os edita conforme avança no jogo. O plano só cria as entradas, com times
   provisórios.
 - 2026-12-28: a sala e a arena com as cores do Steven entram no plano.
+- 2026-12-28: **Steven é sempre o campeão e Wallace sempre o líder**, inclusive depois da Liga e nas revanches. Juan sai
+  do jogo como líder.
+- 2026-12-28: no Sky Pillar vale a versão do Legacy: Wallace deduz sozinho pelas inscrições da caverna, sem a pergunta ao
+  jogador.
+- 2026-12-28: o Sceptile Mega, que neste hack é uma versão regional dragão, também deve aprender Draco Meteor.
 
 ## Como o Legacy resolveu
 
@@ -52,62 +57,57 @@ Elite Four, recompensa do Juan, reescrita de Maxie e Archie).
 - Wallace não diz mais que largou o ginásio. Depois da crise ele convida o jogador e entra no ginásio.
 - A troca é controlada por `FLAG_IS_CHAMPION`.
 
-## Decisões pendentes
-
-1. **Quem ocupa cada lugar depois da Liga?** Com Lance em Meteor Falls, Steven não tem mais outra luta no pós-game.
-   - **A: igual ao Legacy.** Wallace desafia o jogador na Liga e Juan assume o ginásio. Aproveita as revanches do Juan,
-     mas Steven é enfrentado uma única vez no jogo inteiro e a Liga volta a terminar em água.
-   - **B (recomendada): fixo.** Steven sempre campeão e Wallace sempre líder, com as revanches. Os quatro espaços de
-     revanche do Juan passam para o Wallace. Juan deixa de ser líder e só é citado como mestre dele, ou vira um
-     personagem da cidade. A sala do campeão não precisa trocar de personagem nem de cor, e a carta na casa do Steven
-     precisa de ajuste, porque diz que ele não volta tão cedo.
-2. **Como Wallace descobre o Sky Pillar?**
-   - **Hoje:** Wallace não sabe onde está Rayquaza e pergunta ao jogador, que escolhe em uma lista.
-   - **Legacy:** não há pergunta. Wallace se apresenta como líder, conta que estudou as inscrições da caverna e que elas
-     falam de um "Dragon Lord" que acalma os outros dois. Ele mesmo conclui que é o Sky Pillar, na Route 131, diz que
-     sabe abrir a porta e vai na frente.
-   - Recomendação: manter a pergunta e trocar só a apresentação dele.
-
 ## Levantamento
 
 **Obrigatório antes de executar. Aprovado pelo usuário em:** _(ainda não)_
 
-Este é um levantamento preliminar, feito por leitura. As partes de pós-game com Juan e Wallace na Liga valem só para a
-opção A.
+Este é um levantamento preliminar, feito por leitura.
 
 ### O que muda: fluxo
 
 | Lugar | Mudança |
 |---|---|
-| `EverGrandeCity_ChampionsRoom` | Steven na primeira vez, Wallace nas revanches. Falas de Steven, do rival e de Birch |
-| `EverGrandeCity_HallOfFame` | Quem acompanha o jogador segue a mesma regra |
-| `SootopolisCity_Gym_1F` | Wallace entrega insígnia e TM. Depois da Liga, Juan |
+| `EverGrandeCity_ChampionsRoom` | Steven no lugar do Wallace, com falas próprias. Rever as falas do rival e de Birch |
+| `EverGrandeCity_HallOfFame` | Steven acompanha o jogador |
+| `SootopolisCity_Gym_1F` | Wallace no lugar do Juan: luta, insígnia, TM, registro e revanches |
+| `CaveOfOrigin_B1F` | Sai a pergunta sobre Rayquaza. Wallace se apresenta como líder e deduz o Sky Pillar |
 | `SootopolisCity` | Wallace convida e entra no ginásio, em vez de dar passagem. Placa do ginásio |
 
 ### O que muda: só falas
 
 | Lugar | Hoje |
 |---|---|
-| `CaveOfOrigin_B1F` | Wallace diz que deixou o ginásio com Juan |
+| `SkyPillar_Outside` | Wallace diz que deixou o jogador para trás. Ajustar para o combinado de se encontrarem lá |
+| `SootopolisCity` (Steven) | Falas sobre Wallace e o Sky Pillar, para combinar com a nova dedução |
 | `SootopolisCity_Gym_B1F` | As treinadoras citam Juan como líder |
 | `SootopolisCity_PokemonCenter_1F` | O ginásio é "do mestre do Wallace" |
 | `SootopolisCity_House3` | "SOOTOPOLIS's JUAN has many fans" (o Legacy não ajustou) |
-| `MossdeepCity` | Boato do líder novo que treinou Wallace (rever também no Legacy) |
-| `data/text/match_call.inc` | Wallace pergunta se o jogador conhece Steven e diz que ele raramente luta. Juan fala da "nossa batalha" antes de ela existir. Steven dá parabéns pelo Hall da Fama como quem não estava lá |
+| `MossdeepCity` | Boato do líder novo que treinou Wallace  |
+| `data/text/match_call.inc` | As quatro ligações do Juan passam a ser do Wallace. Sai a ligação do Wallace como campeão. Steven dá parabéns pelo Hall da Fama como quem não estava lá |
 
-Já combinam com a ideia: a carta e o Beldum na casa do Steven, e as falas dele em Granite Cave.
+A carta na casa do Steven diz que ele não volta tão cedo e precisa combinar com ele estar na Liga. O Beldum continua.
+As falas de Granite Cave já combinam.
 O tutor de Double-Edge fala do líder de Sootopolis sem citar nome.
 
 ### O que muda: dados e C
 
-- **Treinadores:** na opção B não há ID novo: `TRAINER_WALLACE` vira a luta do ginásio, `TRAINER_STEVEN` a da Liga e o
-  Lance fica com o ID do Juan que sobrar (`TRAINER_JUAN_1`). Na opção A entram dois IDs novos.
-- **Classe:** Steven campeão usa `Champion`, o que já traz a arena e a música de vitória da Liga. A arena usa a paleta
-  `wallace.pal`. Precisa também de `Mugshot`.
-- **Match call:** Juan só deve ser registrado depois da primeira luta com ele. A luta com Wallace no ginásio usa um ID
-  fora da tabela de revanche, então o contato dele só deve aparecer depois da luta na Liga (a confirmar).
-- **Revanches do Juan:** dependem de `TRAINER_JUAN_1` constar como vencido. O Legacy marca isso com `settrainerflag` ao
-  vencer Wallace. O primeiro encontro com Juan precisa de fala própria, porque a atual diz "returned" e "again".
+- **Treinadores:** nenhum ID novo. Cada ID mantém a função que tem hoje e só muda de dono, o que também preserva os
+  saves:
+
+  | ID | Hoje | Passa a ser |
+  |---|---|---|
+  | 272 | `TRAINER_JUAN_1` | `TRAINER_WALLACE_1` (ginásio) |
+  | 798 a 801 | `TRAINER_JUAN_2` a `5` | `TRAINER_WALLACE_2` a `5` (revanches) |
+  | 335 | `TRAINER_WALLACE` | `TRAINER_STEVEN` (Liga) |
+  | 804 | `TRAINER_STEVEN` | `TRAINER_LANCE` (Meteor Falls) |
+
+- **Revanche e contatos:** `REMATCH_JUAN` vira `REMATCH_WALLACE` e o atual `REMATCH_WALLACE` vira `REMATCH_STEVEN`, com
+  as flags e os textos correspondentes. Steven já tem contato próprio no PokéNav (`MC_HEADER_STEVEN`), então o contato
+  de campeão do Wallace sai em vez de virar um segundo Steven. A confirmar antes de executar: se a entrada da Liga
+  funciona sem contato.
+- **Classe:** Steven usa `Champion`, que já traz a arena e a música de vitória da Liga, mais `Mugshot`. Wallace usa
+  `Leader`.
+- **Menu:** `MULTI_WHERES_RAYQUAZA` fica sem uso e pode sair.
 
 ### Lance em Meteor Falls
 
@@ -116,9 +116,17 @@ O tutor de Double-Edge fala do líder de Sootopolis sem citar nome.
 - **Acesso:** a entrada é aberta por `MeteorFalls_1F_1R_OnLoad` quando `FLAG_SYS_GAME_CLEAR` está ligada. Basta abrir
   sempre. Ela fica acima de uma cachoeira, então pelo caminho principal o jogador só chega com Waterfall, ou seja,
   depois do 8º ginásio. O teto de nível nesse ponto é 75.
-- **Draco Meteor:** usa a macro `move_tutor`, sem flag, para poder ensinar quantas vezes quiser. A lista de quem pode
-  aprender é gerada no build a partir de `all_learnables.json`. Hoje 78 entradas têm o golpe, todas de dragões, menos
-  Mew. **Ampharos**, que é dragão neste hack, não está na lista e precisa ser incluído.
+- **Draco Meteor:** usa a macro `move_tutor`, sem flag, para poder ensinar quantas vezes quiser. Hoje 78 entradas de
+  `all_learnables.json` têm o golpe, todas de dragões, menos Mew. Faltam estes dragões do hack:
+
+  | Pokémon | Situação |
+  |---|---|
+  | Ampharos | Falta o golpe na lista dele |
+  | Sceptile Mega | Usa a lista do Sceptile comum. Precisa de lista própria, senão o Sceptile de planta também aprende |
+  | Charizard Mega X | Mesmo caso do Sceptile Mega (evolui com Dragon Fang). **Confirmar com o usuário** |
+
+  As inclusões vão em `tools/learnset_helpers/porymoves_files/_custom.json`, porque `all_learnables.json` é gerado a
+  partir dali. As listas próprias precisam repetir os golpes da forma comum.
 - **Fala que já combina:** Nicolas, na sala ao lado, diz que os usuários de dragão treinam ali e que "the CHAMPION even
   visits".
 - **Nomes internos:** manter `MeteorFalls_StevensCave` no mapa, para não mexer em layout e encontros à toa. Renomear a
@@ -126,24 +134,16 @@ O tutor de Double-Edge fala do líder de Sootopolis sem citar nome.
 
 ### Cores do Steven
 
-O Legacy usa os mesmos desenhos da sala e troca só as paletas, com um tileset novo e uma cópia do layout. Para a arena
-usa outra paleta. Na opção B basta apontar o layout da sala para o tileset novo e trocar a paleta da arena de campeão,
-sem código. Na opção A é preciso escolher layout e arena conforme o adversário. As paletas podem ser próprias ou as do
-Legacy, com crédito.
-
-### Proposta técnica (só na opção A): menos flags que o Legacy
-
-O Legacy colocou dois personagens em cada mapa e criou seis flags para esconder um deles. Aqui dá para usar **um só
-personagem com gráfico variável** (`OBJ_EVENT_GFX_VAR_1`), escolhido na entrada do mapa conforme `FLAG_IS_CHAMPION`.
-Os movimentos continuam os mesmos, não há flag nova e saves existentes não mostram os dois sobrepostos.
-Na sala do campeão o `VAR_0` já é do rival, por isso o `VAR_1`.
+O Legacy usa os mesmos desenhos da sala e troca só as paletas. Aqui basta criar um tileset novo com outra paleta, apontar
+o layout da sala do campeão para ele e trocar a paleta da arena de campeão. O tileset atual não pode ser alterado
+direto, porque é o mesmo das salas da Elite Four. As paletas podem ser próprias ou as do Legacy, com crédito.
 
 ### O que é compartilhado e pode quebrar
 
-- **IDs de treinador (só na opção A):** há 8 livres (856 a 863). A branch `tate-liza-multi-battle`, ainda fora da master, usa 856 e 857.
-  Usar 858 e 859 se ela for entrar.
-- **`FLAG_IS_CHAMPION`** é ligada dentro do Hall da Fama. Nada depois desse ponto na mesma cena pode depender dela para
-  saber quem está ali.
+- **Renomeação de IDs:** `TRAINER_WALLACE` e `TRAINER_STEVEN` passam a significar outra luta. Renomear na ordem certa,
+  para um nome não cair no papel do outro.
+- **Parceiro do Space Center:** `PARTNER_STEVEN` é separado e não muda.
+- **Branch `tate-liza-multi-battle`:** também mexe em `opponents.h` e `trainers.party`. Pode dar conflito no merge.
 - **`VAR_SOOTOPOLIS_WALLACE_STATE`** guarda para que lado Wallace deu passagem. Se ele entrar no ginásio, a variável
   perde o uso e o objeto precisa ficar escondido.
 - **Texto de derrota do Juan** é longo e exigiu aumentar um buffer de batalha. O do Wallace deve ser mais curto.
@@ -161,12 +161,12 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
 3. **Sootopolis e arredores:** cena do Wallace, placa, Cave of Origin, Pokémon Center, House3 e Mossdeep.
 4. **Liga:** sala do campeão e Hall da Fama com Steven, mais as cores da sala e da arena.
 5. **Meteor Falls:** Lance, sala aberta e tutor de Draco Meteor.
-6. **Pós-game:** match call, carta do Steven e o que depender da decisão 1.
+6. **Pós-game:** match call e carta do Steven.
 
 ## Progresso
 
 - [x] 2026-12-28: levantamento preliminar por leitura, comparando com o Emerald Legacy. Nada foi compilado nem testado
-- [ ] Decisões pendentes respondidas
+- [x] 2026-12-28: decisões de fluxo respondidas
 - [ ] Levantamento aprovado
 - [ ] Implementação
 - [ ] Build e `make check`
@@ -176,13 +176,15 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
 
 ## Como testar
 
-1. Chegar a Sootopolis durante a crise e falar com Wallace na Cave of Origin: ele se apresenta como líder.
+1. Chegar a Sootopolis durante a crise e falar com Wallace na Cave of Origin: ele se apresenta como líder
+   e indica o Sky Pillar sem perguntar nada.
 2. Depois do Rayquaza, falar com Wallace na frente do ginásio, vindo de cada lado possível: ele entrega Waterfall e
    entra. Sair e voltar ao mapa: ele não reaparece do lado de fora.
 3. Vencer Wallace: insígnia, TM, estátua e guia corretos. Repetir com a mochila cheia.
 4. Vencer a Liga: Steven é o campeão e acompanha o jogador até o Hall da Fama.
 5. Antes da Liga, com Waterfall: entrar na sala de Meteor Falls, vencer Lance e ensinar Draco Meteor a um dragão. Tentar
-   com um Pokémon que não é dragão e com Ampharos. Falar de novo e ensinar a um segundo dragão.
-6. Depois da Liga: conferir campeão, líder, contatos e revanches conforme a decisão 1.
+   com Ampharos, Sceptile Mega, Sceptile comum (não pode) e um Pokémon que não é dragão. Falar de novo e ensinar a um segundo dragão.
+6. Depois da Liga: Steven é o campeão de novo, Wallace registra no PokéNav e aceita revanche. Juan não aparece em
+   lugar nenhum.
 7. Fazer os passos 4 e 6 com um personagem masculino e um feminino, porque as falas do rival mudam.
-8. Carregar um save que já venceu a Liga: só um personagem em cada sala.
+8. Carregar um save que já venceu a Liga e conferir ginásio, Liga e contatos.
