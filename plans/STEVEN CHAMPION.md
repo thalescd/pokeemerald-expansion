@@ -44,7 +44,8 @@ Elite Four, recompensa do Juan, reescrita de Maxie e Archie).
   do jogo como líder.
 - 2026-12-28: no Sky Pillar vale a versão do Legacy: Wallace deduz sozinho pelas inscrições da caverna, sem a pergunta ao
   jogador.
-- 2026-12-28: o Sceptile Mega, que neste hack é uma versão regional dragão, também deve aprender Draco Meteor.
+- 2026-12-28: o Sceptile Mega e o Charizard Mega X, que neste hack são versões regionais dragão, também devem aprender
+  Draco Meteor.
 
 ## Como o Legacy resolveu
 
@@ -101,10 +102,10 @@ O tutor de Double-Edge fala do líder de Sootopolis sem citar nome.
   | 335 | `TRAINER_WALLACE` | `TRAINER_STEVEN` (Liga) |
   | 804 | `TRAINER_STEVEN` | `TRAINER_LANCE` (Meteor Falls) |
 
-- **Revanche e contatos:** `REMATCH_JUAN` vira `REMATCH_WALLACE` e o atual `REMATCH_WALLACE` vira `REMATCH_STEVEN`, com
-  as flags e os textos correspondentes. Steven já tem contato próprio no PokéNav (`MC_HEADER_STEVEN`), então o contato
-  de campeão do Wallace sai em vez de virar um segundo Steven. A confirmar antes de executar: se a entrada da Liga
-  funciona sem contato.
+- **Revanche e contatos:** `REMATCH_JUAN` vira `REMATCH_WALLACE`, com as flags e os textos correspondentes. A entrada da
+  Liga (o atual `REMATCH_WALLACE`) sai da tabela junto com o contato `MC_HEADER_WALLACE`, porque Steven já tem contato
+  próprio (`MC_HEADER_STEVEN`). Tirar só o contato não basta: o PokéNav mostraria um segundo Steven, como treinador
+  comum, depois da luta. A entrada é a última da tabela e a Elite Four não tem revanche por ali, então nada se perde.
 - **Classe:** Steven usa `Champion`, que já traz a arena e a música de vitória da Liga, mais `Mugshot`. Wallace usa
   `Leader`.
 - **Menu:** `MULTI_WHERES_RAYQUAZA` fica sem uso e pode sair.
@@ -123,10 +124,11 @@ O tutor de Double-Edge fala do líder de Sootopolis sem citar nome.
   |---|---|
   | Ampharos | Falta o golpe na lista dele |
   | Sceptile Mega | Usa a lista do Sceptile comum. Precisa de lista própria, senão o Sceptile de planta também aprende |
-  | Charizard Mega X | Mesmo caso do Sceptile Mega (evolui com Dragon Fang). **Confirmar com o usuário** |
+  | Charizard Mega X | Mesmo caso do Sceptile Mega (evolui com Dragon Fang) |
 
   As inclusões vão em `tools/learnset_helpers/porymoves_files/_custom.json`, porque `all_learnables.json` é gerado a
-  partir dali. As listas próprias precisam repetir os golpes da forma comum.
+  partir dali. As listas próprias precisam repetir os golpes da forma comum. O gerador cria a lista nova sozinho quando
+  `.teachableLearnset` da espécie aponta para um nome novo.
 - **Fala que já combina:** Nicolas, na sala ao lado, diz que os usuários de dragão treinam ali e que "the CHAMPION even
   visits".
 - **Nomes internos:** manter `MeteorFalls_StevensCave` no mapa, para não mexer em layout e encontros à toa. Renomear a
@@ -183,7 +185,7 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
 3. Vencer Wallace: insígnia, TM, estátua e guia corretos. Repetir com a mochila cheia.
 4. Vencer a Liga: Steven é o campeão e acompanha o jogador até o Hall da Fama.
 5. Antes da Liga, com Waterfall: entrar na sala de Meteor Falls, vencer Lance e ensinar Draco Meteor a um dragão. Tentar
-   com Ampharos, Sceptile Mega, Sceptile comum (não pode) e um Pokémon que não é dragão. Falar de novo e ensinar a um segundo dragão.
+   com Ampharos, Sceptile Mega, Charizard Mega X, Sceptile e Charizard comuns (não podem) e um Pokémon que não é dragão. Falar de novo e ensinar a um segundo dragão.
 6. Depois da Liga: Steven é o campeão de novo, Wallace registra no PokéNav e aceita revanche. Juan não aparece em
    lugar nenhum.
 7. Fazer os passos 4 e 6 com um personagem masculino e um feminino, porque as falas do rival mudam.
