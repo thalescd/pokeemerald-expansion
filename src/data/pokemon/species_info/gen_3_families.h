@@ -290,7 +290,7 @@ const struct SpeciesInfo gSpeciesInfoGen3[] =
     #endif //OW_BATTLE_ONLY_FORMS
         //.isMegaEvolution = TRUE,
         .levelUpLearnset = sSceptileMegaLevelUpLearnset,
-        .teachableLearnset = sSceptileTeachableLearnset,
+        .teachableLearnset = sSceptileMegaTeachableLearnset,
         .formSpeciesIdTable = sSceptileFormSpeciesIdTable,
         //.formChangeTable = sSceptileFormChangeTable,
     },

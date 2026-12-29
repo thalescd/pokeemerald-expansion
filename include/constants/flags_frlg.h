@@ -2477,7 +2477,7 @@
 #define FLAG_DEFEATED_FORTREE_GYM                                   0
 #define FLAG_DEFEATED_MOSSDEEP_GYM                                  0
 #define FLAG_DEFEATED_SOOTOPOLIS_GYM                                0
-#define FLAG_DEFEATED_METEOR_FALLS_STEVEN                           0
+#define FLAG_DEFEATED_METEOR_FALLS_LANCE                            0
 
 #define FLAG_DEFEATED_ELITE_4_SIDNEY                                0
 #define FLAG_DEFEATED_ELITE_4_PHOEBE                                0

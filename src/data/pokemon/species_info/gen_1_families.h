@@ -663,7 +663,7 @@ const struct SpeciesInfo gSpeciesInfoGen1[] =
     #endif //OW_BATTLE_ONLY_FORMS
         //.isMegaEvolution = TRUE,
         .levelUpLearnset = sCharizardXLevelUpLearnset,
-        .teachableLearnset = sCharizardTeachableLearnset,
+        .teachableLearnset = sCharizardMegaXTeachableLearnset,
         .formSpeciesIdTable = sCharizardFormSpeciesIdTable,
         //.formChangeTable = sCharizardFormChangeTable,
     },

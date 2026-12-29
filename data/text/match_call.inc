@@ -2805,11 +2805,13 @@ MatchCall_Text_Steven6::
 
 MatchCall_Text_Steven7::
 	.string "STEVEN: {PLAYER}{KUN}… Congratulations\n"
-	.string "for entering the HALL OF FAME.\p"
+	.string "again on entering the HALL OF FAME.\p"
 	.string "… … … … … …\n"
 	.string "… … … … … …\p"
-	.string "I hope we can meet again\n"
-	.string "somewhere!$"
+	.string "Our battle made me want to train\n"
+	.string "even harder with my POKéMON.\p"
+	.string "I'll be waiting for you at the\n"
+	.string "POKéMON LEAGUE. Come anytime!$"
 
 MatchCall_Text_BirchRegisterCall:
 	.string "PROF. BIRCH: Oh, {PLAYER}{KUN}!\n"

@@ -191,22 +191,62 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
     fala "WALLACE is waiting for you inside" depois da entrega de Waterfall. Não compilado
   - [x] 2026-12-29: fase 4, sala do campeão e Hall da Fama com Steven, com as falas do Ruby. Cores originais do Ruby (as
     mesmas que o Legacy usa): `gTileset_EliteFourSteven` na sala e `steven.pal` na arena. Não compilado
-- [ ] Build e `make check`
+  - [x] 2026-12-29: fase 5, Lance em Meteor Falls com a sala sempre aberta. Depois da luta ele ensina Draco Meteor
+    quantas vezes o jogador quiser. Ampharos, Sceptile Mega e Charizard Mega X aprendem; as formas comuns não (conferido
+    simulando o gerador de listas). Não compilado
+  - [x] 2026-12-29: fase 6, ligação do Steven depois da Liga fala da luta entre os dois. A carta na casa dele ficou como
+    está: o Ruby usa quase o mesmo texto, também com Steven campeão. Não compilado
+- [ ] Build das fases 4 a 6 e `make check`
 - [ ] Teste no emulador
 - [ ] Commits
 - [ ] Merge na `master`
 
 ## Como testar
 
-1. Chegar a Sootopolis durante a crise e falar com Wallace na Cave of Origin: ele se apresenta como líder
-   e indica o Sky Pillar sem perguntar nada.
-2. Depois do Rayquaza, falar com Wallace na frente do ginásio, vindo de cada lado possível: ele entrega Waterfall e
-   entra. Sair e voltar ao mapa: ele não reaparece do lado de fora.
-3. Vencer Wallace: insígnia, TM, estátua e guia corretos. Repetir com a mochila cheia.
-4. Vencer a Liga: Steven é o campeão e acompanha o jogador até o Hall da Fama.
-5. Antes da Liga, com Waterfall: entrar na sala de Meteor Falls, vencer Lance e ensinar Draco Meteor a um dragão. Tentar
-   com Ampharos, Sceptile Mega, Charizard Mega X, Sceptile e Charizard comuns (não podem) e um Pokémon que não é dragão. Falar de novo e ensinar a um segundo dragão.
-6. Depois da Liga: Steven é o campeão de novo, Wallace registra no PokéNav e aceita revanche. Juan não aparece em
-   lugar nenhum.
-7. Fazer os passos 4 e 6 com um personagem masculino e um feminino, porque as falas do rival mudam.
-8. Carregar um save que já venceu a Liga e conferir ginásio, Liga e contatos.
+Nada abaixo foi testado em emulador. Marcar conforme for testando.
+
+**Sootopolis e Sky Pillar (fase 3)**
+- [ ] Steven leva até a Cave of Origin e apresenta Wallace como líder.
+- [ ] Wallace deduz o Sky Pillar sem fazer pergunta e some da caverna.
+- [ ] No Sky Pillar, a porta está aberta e a cena vai até o fim.
+- [ ] De volta a Sootopolis durante a crise, a fala do Steven cita a Route 131.
+- [ ] Depois do Rayquaza, falar com Maxie e Archie e então com Wallace, vindo da esquerda, da direita e de baixo: ele
+  entrega Waterfall, a porta abre e ele entra.
+- [ ] Steven, do lado de fora, diz que Wallace espera lá dentro.
+- [ ] Entrar no Pokémon Center e sair: Wallace não reaparece do lado de fora.
+- [ ] Placa do ginásio, Pokémon Center, House3 e o boato em Mossdeep falam de Wallace.
+
+**Ginásio (fase 2)**
+- [ ] Guia, treinadoras e estátua citam Wallace, antes e depois da vitória.
+- [ ] Vencer Wallace: insígnia, TM03 (Liquidation) e contato no PokéNav, incluindo a página de detalhes.
+- [ ] Repetir a entrega do TM com a mochila cheia.
+
+**Meteor Falls (fase 5)**
+- [ ] A entrada da sala está aberta antes da Liga, e só se chega a ela com Waterfall.
+- [ ] O sprite do Lance aparece com as cores certas, no mapa e na batalha.
+- [ ] Vencer Lance: ele oferece Draco Meteor logo em seguida.
+- [ ] Recusar, falar de novo e ensinar. Repetir com um segundo Pokémon.
+- [ ] Podem aprender: Ampharos, Sceptile Mega, Charizard Mega X e um dragão comum.
+- [ ] Não podem: Sceptile e Charizard comuns, e um Pokémon que não é dragão.
+- [ ] Sceptile Mega e Charizard Mega X continuam aprendendo os TMs de antes.
+- [ ] A cena da Team Magma em Meteor Falls funciona como antes, com a entrada nova já aberta.
+
+**Liga (fase 4)**
+- [ ] A sala do campeão está nas cores do Steven, e as quatro salas da Elite Four não mudaram.
+- [ ] A arena da batalha contra Steven está nas cores dele.
+- [ ] Depois da vitória: rival, Birch, Steven e a caminhada até o Hall da Fama, sem ninguém preso no caminho.
+- [ ] Repetir com personagem masculino e feminino, porque o rival muda.
+
+**Pós-game (fases 1 e 6)**
+- [ ] Steven é o campeão de novo na segunda passagem.
+- [ ] O PokéNav mostra um só Steven, e a ligação dele fala da luta na Liga.
+- [ ] Wallace liga, aceita revanche e a revanche em dupla funciona.
+- [ ] Juan não aparece em lugar nenhum.
+
+**Saves antigos**
+- [ ] Save que já venceu a Liga: ginásio, Liga e contatos corretos.
+- [ ] Save que já tinha vencido Steven em Meteor Falls: a flag é a mesma, então Lance conta como vencido e já ensina
+  Draco Meteor sem lutar. Isso é esperado.
+
+**Observação:** a lista das duas Megas é uma cópia da lista da forma comum. Golpe novo dado ao Sceptile ou ao Charizard
+em `_custom.json` precisa ser repetido na entrada da Mega.
