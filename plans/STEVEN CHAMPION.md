@@ -213,15 +213,18 @@ Marcado = testado pelo usuário no emulador em 2026-12-29. O resto não foi test
 - [x] Wallace deduz o Sky Pillar sem fazer pergunta e some da caverna.
 - [x] No Sky Pillar, a porta está aberta e a cena vai até o fim.
 - [ ] De volta a Sootopolis durante a crise, a fala do Steven cita a Route 131.
-- [ ] Depois do Rayquaza, falar com Maxie e Archie e então com Wallace, vindo da esquerda, da direita e de baixo: ele
-  entrega Waterfall, a porta abre e ele entra.
+- [x] Depois do Rayquaza, falar com Maxie e Archie e então com Wallace, vindo de baixo: ele entrega Waterfall, a porta
+  abre e ele entra.
+- [ ] O mesmo, vindo da esquerda e da direita.
 - [x] Steven, do lado de fora, diz que Wallace espera lá dentro.
 - [x] Entrar no Pokémon Center e sair: Wallace não reaparece do lado de fora.
 - [ ] Placa do ginásio, Pokémon Center, House3 e o boato em Mossdeep falam de Wallace.
 
 **Ginásio (fase 2)**
 - [ ] Guia, treinadoras e estátua citam Wallace, antes e depois da vitória.
-- [ ] Vencer Wallace: insígnia, TM03 (Liquidation) e contato no PokéNav, incluindo a página de detalhes.
+- [x] Vencer Wallace: insígnia, TM03 e contato no PokéNav. O usuário não reparou no nome do golpe; no código o TM03 é
+  Liquidation.
+- [ ] Página de detalhes do Wallace no PokéNav.
 - [ ] Repetir a entrega do TM com a mochila cheia.
 
 **Meteor Falls (fase 5)**
