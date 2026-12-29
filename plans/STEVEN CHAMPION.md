@@ -197,6 +197,8 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
   - [x] 2026-12-29: fase 6, ligação do Steven depois da Liga fala da luta entre os dois. A carta na casa dele ficou como
     está: o Ruby usa quase o mesmo texto, também com Steven campeão. Não compilado
   - [x] 2026-12-29: build das fases 4 a 6 feito pelo usuário, sem erros aparentes. Nada testado em emulador
+  - [x] 2026-12-29: primeira rodada de testes do usuário no emulador, 12 itens passaram e nenhuma falha foi relatada. O
+    que não está marcado em "Como testar" continua sem teste
 - [ ] `make check`
 - [ ] Teste no emulador
 - [ ] Commits
@@ -204,17 +206,17 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
 
 ## Como testar
 
-Nada abaixo foi testado em emulador. Marcar conforme for testando.
+Marcado = testado pelo usuário no emulador em 2026-12-29. O resto não foi testado ou não foi observado. Marcar conforme for testando.
 
 **Sootopolis e Sky Pillar (fase 3)**
-- [ ] Steven leva até a Cave of Origin e apresenta Wallace como líder.
-- [ ] Wallace deduz o Sky Pillar sem fazer pergunta e some da caverna.
-- [ ] No Sky Pillar, a porta está aberta e a cena vai até o fim.
+- [x] Steven leva até a Cave of Origin e apresenta Wallace como líder.
+- [x] Wallace deduz o Sky Pillar sem fazer pergunta e some da caverna.
+- [x] No Sky Pillar, a porta está aberta e a cena vai até o fim.
 - [ ] De volta a Sootopolis durante a crise, a fala do Steven cita a Route 131.
 - [ ] Depois do Rayquaza, falar com Maxie e Archie e então com Wallace, vindo da esquerda, da direita e de baixo: ele
   entrega Waterfall, a porta abre e ele entra.
-- [ ] Steven, do lado de fora, diz que Wallace espera lá dentro.
-- [ ] Entrar no Pokémon Center e sair: Wallace não reaparece do lado de fora.
+- [x] Steven, do lado de fora, diz que Wallace espera lá dentro.
+- [x] Entrar no Pokémon Center e sair: Wallace não reaparece do lado de fora.
 - [ ] Placa do ginásio, Pokémon Center, House3 e o boato em Mossdeep falam de Wallace.
 
 **Ginásio (fase 2)**
@@ -223,19 +225,19 @@ Nada abaixo foi testado em emulador. Marcar conforme for testando.
 - [ ] Repetir a entrega do TM com a mochila cheia.
 
 **Meteor Falls (fase 5)**
-- [ ] A entrada da sala está aberta antes da Liga, e só se chega a ela com Waterfall.
-- [ ] O sprite do Lance aparece com as cores certas, no mapa e na batalha.
-- [ ] Vencer Lance: ele oferece Draco Meteor logo em seguida.
-- [ ] Recusar, falar de novo e ensinar. Repetir com um segundo Pokémon.
+- [x] A entrada da sala está aberta antes da Liga, e só se chega a ela com Waterfall.
+- [x] O sprite do Lance aparece com as cores certas, no mapa e na batalha.
+- [x] Vencer Lance: ele oferece Draco Meteor logo em seguida.
+- [x] Recusar, falar de novo e ensinar. Repetir com um segundo Pokémon.
 - [ ] Podem aprender: Ampharos, Sceptile Mega, Charizard Mega X e um dragão comum.
 - [ ] Não podem: Sceptile e Charizard comuns, e um Pokémon que não é dragão.
 - [ ] Sceptile Mega e Charizard Mega X continuam aprendendo os TMs de antes.
 - [ ] A cena da Team Magma em Meteor Falls funciona como antes, com a entrada nova já aberta.
 
 **Liga (fase 4)**
-- [ ] A sala do campeão está nas cores do Steven, e as quatro salas da Elite Four não mudaram.
-- [ ] A arena da batalha contra Steven está nas cores dele.
-- [ ] Depois da vitória: rival, Birch, Steven e a caminhada até o Hall da Fama, sem ninguém preso no caminho.
+- [x] A sala do campeão está nas cores do Steven, e as quatro salas da Elite Four não mudaram.
+- [x] A arena da batalha contra Steven está nas cores dele.
+- [x] Depois da vitória: rival, Birch, Steven e a caminhada até o Hall da Fama, sem ninguém preso no caminho.
 - [ ] Repetir com personagem masculino e feminino, porque o rival muda.
 
 **Pós-game (fases 1 e 6)**
