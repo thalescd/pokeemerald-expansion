@@ -357,7 +357,7 @@ const struct BattleEnvironment gBattleEnvironmentInfo[BATTLE_ENVIRONMENT_COUNT] 
         .camouflageBlend = BUILDING_CAMOUFLAGE_BLEND,
         .entry = ENVIRONMENT_ENTRY(Building),
         .background = ENVIRONMENT_BACKGROUND(Stadium),
-        .palette = gBattleEnvironmentPalette_StadiumWallace,
+        .palette = gBattleEnvironmentPalette_StadiumSteven,
         .battleIntroSlide = BUILDING_BATTLE_INTRO_SLIDE,
     },
 

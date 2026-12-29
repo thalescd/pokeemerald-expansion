@@ -189,6 +189,8 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
   - [x] 2026-12-29: build das fases 1 a 3 feito pelo usuário, sem erros. Nada testado em emulador
   - [x] 2026-12-29: falas do ginásio, da placa, do Pokémon Center e da House3 trocadas pelas do Ruby. Steven ganhou a
     fala "WALLACE is waiting for you inside" depois da entrega de Waterfall. Não compilado
+  - [x] 2026-12-29: fase 4, sala do campeão e Hall da Fama com Steven, com as falas do Ruby. Cores originais do Ruby (as
+    mesmas que o Legacy usa): `gTileset_EliteFourSteven` na sala e `steven.pal` na arena. Não compilado
 - [ ] Build e `make check`
 - [ ] Teste no emulador
 - [ ] Commits

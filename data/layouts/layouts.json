@@ -1261,7 +1261,7 @@
       "width": 13,
       "height": 13,
       "primary_tileset": "gTileset_Building",
-      "secondary_tileset": "gTileset_EliteFour",
+      "secondary_tileset": "gTileset_EliteFourSteven",
       "border_filepath": "data/layouts/EverGrandeCity_ChampionsRoom/border.bin",
       "blockdata_filepath": "data/layouts/EverGrandeCity_ChampionsRoom/map.bin",
       "layout_version": "emerald"
