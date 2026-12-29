@@ -87,8 +87,11 @@ MeteorFalls_1F_1R_EventScript_MagmaStealsMeteoriteScene::
 	setflag FLAG_MET_ARCHIE_METEOR_FALLS
 	setflag FLAG_HIDE_FALLARBOR_TOWN_BATTLE_TENT_SCOTT
 	setvar VAR_METEOR_FALLS_STATE, 1
-	releaseall
-	end
+	applymovement LOCALID_PLAYER, MeteorFalls_1F_1R_Movement_PlayerApproachCozmo
+	waitmovement 0
+	applymovement LOCALID_METEOR_FALLS_COZMO, Common_Movement_FaceUp
+	waitmovement 0
+	goto MeteorFalls_1F_1R_EventScript_MeetCozmo
 
 MeteorFalls_1F_1R_Movement_MagmaGruntApproachPlayer:
 	walk_right
@@ -217,18 +220,42 @@ MeteorFalls_1F_1R_Movement_PushPlayerOutOfWay:
 	face_right
 	step_end
 
+MeteorFalls_1F_1R_Movement_PlayerApproachCozmo:
+	walk_right
+	walk_down
+	walk_down
+	walk_down
+	walk_down
+	walk_left
+	face_down
+	step_end
+
 MeteorFalls_1F_1R_EventScript_ProfCozmo::
-	lock
+	lockall
 	faceplayer
 	goto_if_set FLAG_MET_PROF_COZMO, MeteorFalls_1F_1R_EventScript_MetCozmo
+MeteorFalls_1F_1R_EventScript_MeetCozmo::
 	setflag FLAG_MET_PROF_COZMO
-	msgbox MeteorFalls_1F_1R_Text_MeetProfCozmo, MSGBOX_DEFAULT
-	release
-	end
+	msgbox MeteorFalls_1F_1R_Text_MeetProfCozmo, MSGBOX_YESNO
+	goto MeteorFalls_1F_1R_EventScript_AnswerCozmo
 
 MeteorFalls_1F_1R_EventScript_MetCozmo::
-	msgbox MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney, MSGBOX_DEFAULT
-	release
+	msgbox MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney, MSGBOX_YESNO
+MeteorFalls_1F_1R_EventScript_AnswerCozmo::
+	goto_if_eq VAR_RESULT, YES, MeteorFalls_1F_1R_EventScript_WalkCozmoHome
+	msgbox MeteorFalls_1F_1R_Text_CozmoManageOnMyOwn, MSGBOX_DEFAULT
+	releaseall
+	end
+
+MeteorFalls_1F_1R_EventScript_WalkCozmoHome::
+	msgbox MeteorFalls_1F_1R_Text_CozmoHeadBackTogether, MSGBOX_DEFAULT
+	closemessage
+	clearflag FLAG_HIDE_FALLARBOR_HOUSE_PROF_COZMO
+	setflag FLAG_HIDE_METEOR_FALLS_1F_1R_COZMO
+	delay 30
+	warp MAP_FALLARBOR_TOWN_COZMOS_HOUSE, 7, 4
+	waitstate
+	releaseall
 	end
 
 MeteorFalls_1F_1R_Text_WithThisMeteorite:
@@ -301,9 +328,26 @@ MeteorFalls_1F_1R_Text_MeetProfCozmo:
 	.string "I don't understand any of it.\p"
 	.string "But that TEAM MAGMA…\p"
 	.string "What are they going to do with that\n"
-	.string "METEORITE at MT. CHIMNEY?$"
+	.string "METEORITE at MT. CHIMNEY?\p"
+	.string "I don't know what to do…\n"
+	.string "Could you walk me back to my lab\l"
+	.string "in FALLARBOR TOWN?$"
 
 MeteorFalls_1F_1R_Text_WhatsTeamMagmaDoingAtMtChimney:
 	.string "PROF. COZMO: But that TEAM MAGMA…\p"
 	.string "What are they going to do with that\n"
-	.string "METEORITE at MT. CHIMNEY?$"
+	.string "METEORITE at MT. CHIMNEY?\p"
+	.string "I don't know what to do…\n"
+	.string "Could you walk me back to my lab\l"
+	.string "in FALLARBOR TOWN?$"
+
+MeteorFalls_1F_1R_Text_CozmoHeadBackTogether:
+	.string "Thank you.\n"
+	.string "I feel safer with you.\p"
+	.string "Let's head back together.$"
+
+MeteorFalls_1F_1R_Text_CozmoManageOnMyOwn:
+	.string "Oh… I see…\n"
+	.string "I guess I'll try to\l"
+	.string "manage on my own…\p"
+	.string "Please be careful out there.$"
