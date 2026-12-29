@@ -176,6 +176,10 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
     fase 6, entraram junto. Não compilado
   - [x] 2026-12-29: fase 2, ginásio com Wallace. A fala do TM dizia Water Pulse e agora diz Liquidation, que é o TM
     entregue. Não compilado
+  - [x] 2026-12-29: fase 3, Sootopolis e arredores. Wallace entrega Waterfall e entra no ginásio pela porta. Na Cave of
+    Origin ele deduz o Sky Pillar sozinho e marca o encontro lá. Saíram `MULTI_WHERES_RAYQUAZA` e
+    `VAR_SOOTOPOLIS_WALLACE_STATE` (agora `VAR_UNUSED_0x40D8`; saves antigos podem ter 1 ou 2 nela). Saves em que
+    Waterfall já foi entregue escondem o Wallace de fora ao recarregar o mapa. Não compilado
 - [ ] Build e `make check`
 - [ ] Teste no emulador
 - [ ] Commits

@@ -261,7 +261,7 @@ MossdeepCity_EventScript_DeclineKingsRock::
 	end
 
 MossdeepCity_EventScript_BlackBelt::
-	msgbox MossdeepCity_Text_SootopolisNewGymLeader, MSGBOX_NPC
+	msgbox MossdeepCity_Text_SootopolisGymLeader, MSGBOX_NPC
 	end
 
 MossdeepCity_EventScript_Scott::
@@ -437,13 +437,12 @@ MossdeepCity_Text_ScottSomethingWrongWithTown:
 	.string "I don't think it concerns me in any\n"
 	.string "way, though.$"
 
-MossdeepCity_Text_SootopolisNewGymLeader:
+MossdeepCity_Text_SootopolisGymLeader:
 	.string "Ahh… It feels great letting the waves\n"
 	.string "wash over my feet…\p"
 	.string "Speaking of the waves, you know that\n"
 	.string "island city SOOTOPOLIS?\p"
-	.string "I think the GYM there had a new\n"
-	.string "LEADER come in.\p"
-	.string "People tell me the new LEADER once\n"
-	.string "mentored WALLACE.$"
+	.string "The GYM LEADER there is WALLACE.\p"
+	.string "People tell me that his POKéMON battle\n"
+	.string "as if they were dancing on water.$"
 
