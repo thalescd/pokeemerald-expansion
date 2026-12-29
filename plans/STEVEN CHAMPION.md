@@ -47,6 +47,12 @@ Elite Four, recompensa do Juan, reescrita de Maxie e Archie).
 - 2026-12-28: o Sceptile Mega e o Charizard Mega X, que neste hack são versões regionais dragão, também devem aprender
   Draco Meteor.
 
+- 2026-12-29: usar as falas originais de [pokeruby](https://github.com/pret/pokeruby) (commit `5784633`) sempre que
+  existirem. Texto próprio só onde a história do Emerald é diferente (Cave of Origin, Sky Pillar, revanches, ligações,
+  TM de Liquidation).
+- 2026-12-29: o usuário não pode testar em emulador agora. A implementação segue e os testes ficam anotados em "Como
+  testar".
+
 ## Como o Legacy resolveu
 
 | Momento | Ginásio de Sootopolis | Campeão |
@@ -180,6 +186,9 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
     Origin ele deduz o Sky Pillar sozinho e marca o encontro lá. Saíram `MULTI_WHERES_RAYQUAZA` e
     `VAR_SOOTOPOLIS_WALLACE_STATE` (agora `VAR_UNUSED_0x40D8`; saves antigos podem ter 1 ou 2 nela). Saves em que
     Waterfall já foi entregue escondem o Wallace de fora ao recarregar o mapa. Não compilado
+  - [x] 2026-12-29: build das fases 1 a 3 feito pelo usuário, sem erros. Nada testado em emulador
+  - [x] 2026-12-29: falas do ginásio, da placa, do Pokémon Center e da House3 trocadas pelas do Ruby. Steven ganhou a
+    fala "WALLACE is waiting for you inside" depois da entrega de Waterfall. Não compilado
 - [ ] Build e `make check`
 - [ ] Teste no emulador
 - [ ] Commits

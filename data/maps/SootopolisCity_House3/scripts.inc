@@ -21,8 +21,8 @@ SootopolisCity_House3_EventScript_Girl::
 
 SootopolisCity_House3_Text_WallaceHasManyFansDoYou:
 	.string "You're a POKéMON TRAINER, aren't you?\p"
-	.string "SOOTOPOLIS's WALLACE has many fans.\n"
-	.string "People even cross the sea to see him!\p"
+	.string "SOOTOPOLIS's GYM LEADER WALLACE has\n"
+	.string "many fans.\l"
 	.string "Do you have any?$"
 
 SootopolisCity_House3_Text_YouMustBePrettyStrong:

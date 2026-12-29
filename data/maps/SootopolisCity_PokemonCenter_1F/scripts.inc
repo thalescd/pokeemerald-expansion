@@ -44,12 +44,13 @@ SootopolisCity_PokemonCenter_1F_EventScript_WomanNoLegendaries::
 	end
 
 SootopolisCity_PokemonCenter_1F_Text_WallaceToughestInHoenn:
-	.string "WALLACE is rumored to be the toughest\n"
-	.string "GYM LEADER in the whole HOENN region.\p"
-	.string "He leads the GYM right here in town.\p"
-	.string "But the ELITE FOUR… They're said to be\n"
-	.string "even stronger than WALLACE.\p"
-	.string "How strong could they be?$"
+	.string "WALLACE, this town's GYM LEADER, is a\n"
+	.string "powerful TRAINER.\p"
+	.string "He's rumored to be the best in the\n"
+	.string "whole HOENN region.\p"
+	.string "But the ELITE FOUR…\p"
+	.string "They're said to be even stronger than\n"
+	.string "WALLACE. How strong could they be?$"
 
 SootopolisCity_PokemonCenter_1F_Text_EveryoneTakenRefuge:
 	.string "Everyone in town has taken refuge\n"

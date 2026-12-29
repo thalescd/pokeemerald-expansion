@@ -864,6 +864,7 @@ SootopolisCity_EventScript_Steven::
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 2, SootopolisCity_EventScript_StevenHelpWallace
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 3, SootopolisCity_EventScript_StevenHelpedWallace
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 4, SootopolisCity_EventScript_StevenHelpedWallace
+	goto_if_set FLAG_RECEIVED_HM_WATERFALL, SootopolisCity_EventScript_StevenWallaceIsWaiting
 	goto_if_set FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_StevenMaxieArchieLeft
 	msgbox SootopolisCity_Text_SoThatsRayquaza, MSGBOX_DEFAULT
 	releaseall
@@ -871,6 +872,11 @@ SootopolisCity_EventScript_Steven::
 
 SootopolisCity_EventScript_StevenHelpWallace::
 	msgbox SootopolisCity_Text_KnowWhatsNeededToHelpHim, MSGBOX_DEFAULT
+	releaseall
+	end
+
+SootopolisCity_EventScript_StevenWallaceIsWaiting::
+	msgbox SootopolisCity_Text_WeOweItAllToYou, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1348,8 +1354,7 @@ SootopolisCity_Movement_DestroyTask::
 SootopolisCity_Text_GymSign:
 	.string "SOOTOPOLIS CITY POKéMON GYM\n"
 	.string "LEADER: WALLACE\p"
-	.string "“The GYM LEADER with the beauty\n"
-	.string "of pure water!”$"
+	.string "“Artist, and lover of WATER.”$"
 
 SootopolisCity_Text_CitySign:
 	.string "SOOTOPOLIS CITY\p"
@@ -1625,6 +1630,18 @@ SootopolisCity_Text_MaxieArchieLeft:
 	.string "ARCHIE have gone away somewhere.\p"
 	.string "Perhaps they've gone to MT. PYRE to\n"
 	.string "return those ORBS…$"
+
+SootopolisCity_Text_WeOweItAllToYou:
+	.string "STEVEN: {PLAYER}{KUN}, we owe it all to you.\p"
+	.string "The sky above SOOTOPOLIS has returned\n"
+	.string "to normal. For that, WALLACE sends his\l"
+	.string "thanks, too.\p"
+	.string "And, that same WALLACE is waiting for\n"
+	.string "you inside.\p"
+	.string "He's strong.\n"
+	.string "But the way you are now, you should be\l"
+	.string "on equal footing with him.\p"
+	.string "Give it your best shot.$"
 
 SootopolisCity_Text_HaventYouScaledSkyPillar:
 	.string "WALLACE: Oh?\n"
