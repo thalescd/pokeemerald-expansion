@@ -171,6 +171,11 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
 - [x] 2026-12-28: decisões de fluxo respondidas
 - [x] 2026-12-29: levantamento aprovado
 - [ ] Implementação
+  - [x] 2026-12-29: fase 1, entradas de treinador, tabela de revanche e contatos. Times provisórios: Wallace com os do
+    Juan, Steven com o de Meteor Falls em níveis 55-58, Lance com o de FireRed. As ligações do Wallace, que eram da
+    fase 6, entraram junto. Não compilado
+  - [x] 2026-12-29: fase 2, ginásio com Wallace. A fala do TM dizia Water Pulse e agora diz Liquidation, que é o TM
+    entregue. Não compilado
 - [ ] Build e `make check`
 - [ ] Teste no emulador
 - [ ] Commits
