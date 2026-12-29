@@ -1057,7 +1057,7 @@
 #define FLAG_ITEM_ROUTE_106_TM_PAYBACK                              0x3EC
 #define FLAG_ITEM_ROUTE_109_PP_UP                                   0x3ED
 #define FLAG_ITEM_ROUTE_110_TM_DRAIN_PUNCH                          0x3EE
-#define FLAG_ITEM_ROUTE_110_TM_SNARL                                0x3EF
+#define FLAG_ITEM_ROUTE_110_TM_HEX                                  0x3EF
 #define FLAG_ITEM_ROUTE_111_TM_STOMPING_TANTRUM                     0x3F0
 #define FLAG_ITEM_ROUTE_111_STARDUST                                0x3F1
 #define FLAG_ITEM_ROUTE_111_SCOPE_LENS                              0x3F2

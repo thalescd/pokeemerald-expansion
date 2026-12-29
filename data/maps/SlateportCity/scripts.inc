@@ -1382,6 +1382,7 @@ SlateportCity_Pokemart_TravelingTM:
 	.2byte ITEM_TM10
 	.2byte ITEM_TM73
 	.2byte ITEM_TM76
+	.2byte ITEM_TM_SNARL
 	pokemartlistend
 
 SlateportCity_Text_TravelingTM:

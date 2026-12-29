@@ -6030,7 +6030,7 @@ static const u16 sFuecocoEggMoveLearnset[] = {
     MOVE_BELCH,
     MOVE_CURSE,
     MOVE_ENCORE,
-    MOVE_SLACK_OFF,
+    MOVE_SING,
     MOVE_UNAVAILABLE,
 };
 #endif //P_FAMILY_FUECOCO
