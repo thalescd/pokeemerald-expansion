@@ -2223,38 +2223,32 @@ MatchCall_Text_TateLiza_PostRematch::
 	.string "TATE: It would be nice if…\n"
 	.string "LIZA: We could all battle again!$"
 
-MatchCall_Text_Juan_Preparing::
-	.string "JUAN: Hmm…\n"
-	.string "{PLAYER}{KUN}… Was it?\p"
-	.string "Our battle together--it brought\n"
-	.string "to me memories of when I first\l"
-	.string "encountered WALLACE.\p"
-	.string "Perhaps you are a genius who may\n"
-	.string "yet surpass WALLACE!$"
+MatchCall_Text_Wallace_Preparing::
+	.string "WALLACE: Ah, {PLAYER}{KUN}.\p"
+	.string "Our battle has inspired me to refine\n"
+	.string "my art even further.\p"
+	.string "The POKéMON LEAGUE lies ahead of you.\n"
+	.string "Show them what I saw in you!$"
 
-MatchCall_Text_Juan_PreparingPostGame::
-	.string "JUAN: Fufu… {PLAYER}{KUN}…\n"
-	.string "You've finally achieved your goal.\p"
-	.string "My eye for appraising talent wasn't\n"
-	.string "mistaken…\p"
-	.string "I wish for another chance to meet\n"
-	.string "you, for you have scaled the peak\l"
-	.string "of power and prestige.$"
+MatchCall_Text_Wallace_PreparingPostGame::
+	.string "WALLACE: {PLAYER}{KUN}, my warmest\n"
+	.string "congratulations.\p"
+	.string "So you have surpassed even STEVEN.\n"
+	.string "That is no small feat.\p"
+	.string "I would dearly love to share the stage\n"
+	.string "with you once more.$"
 
-MatchCall_Text_Juan_RematchReady::
-	.string "JUAN: Hoho… {PLAYER}{KUN}…\p"
-	.string "Our SOOTOPOLIS GYM has finally\n"
-	.string "reopened.\p"
-	.string "If you wish to see me, you are\n"
-	.string "welcome to visit anytime.$"
+MatchCall_Text_Wallace_RematchReady::
+	.string "WALLACE: {PLAYER}{KUN}, at last!\p"
+	.string "The SOOTOPOLIS GYM is open again,\n"
+	.string "and the water has never been clearer.\p"
+	.string "Come and see us whenever you wish.$"
 
-MatchCall_Text_Juan_PostRematch::
-	.string "JUAN: {PLAYER}{KUN}…\p"
-	.string "Like the finest music, the battles\n"
-	.string "we wage together strike chords\l"
-	.string "of inspiration in my heart…\p"
-	.string "When I close my eyes, I see visions\n"
-	.string "of you soaring with the melody…$"
+MatchCall_Text_Wallace_PostRematch::
+	.string "WALLACE: {PLAYER}{KUN}…\p"
+	.string "The ripples of our last battle have\n"
+	.string "yet to settle in my heart.\p"
+	.string "It was a truly beautiful performance.$"
 
 MatchCall_Text_Sidney::
 	.string "SIDNEY: Yo, {PLAYER}!\p"
@@ -2291,20 +2285,6 @@ MatchCall_Text_Drake::
 	.string "battles, there is no substitute for\l"
 	.string "the POKéMON LEAGUE!\p"
 	.string "Don't you agree, {PLAYER}?$"
-
-MatchCall_Text_Wallace::
-	.string "WALLACE: Hello, {PLAYER}{KUN}.\n"
-	.string "Have you met STEVEN?\p"
-	.string "He is…\n"
-	.string "Actually incredibly skilled.\p"
-	.string "However, he's an odd soul who\n"
-	.string "rarely battles.\p"
-	.string "Instead, he would rather look for\n"
-	.string "rare stones.\p"
-	.string "I'm sure he's digging in a cave or\n"
-	.string "a craggy mountain somewhere.\p"
-	.string "But what is a rare stone exactly?\n"
-	.string "All I can think of is a METEORITE…$"
 
 MatchCall_Text_MayRayquazaCall:
 	.string "… … … … … …\n"

@@ -1836,12 +1836,11 @@
 #define FLAG_REGISTERED_NORMAN               0
 #define FLAG_REGISTERED_WINONA               0
 #define FLAG_REGISTERED_TATE_AND_LIZA        0
-#define FLAG_REGISTERED_JUAN                 0
+#define FLAG_REGISTERED_WALLACE              0
 #define FLAG_REGISTERED_SIDNEY               0
 #define FLAG_REGISTERED_PHOEBE               0
 #define FLAG_REGISTERED_GLACIA               0
 #define FLAG_REGISTERED_DRAKE                0
-#define FLAG_REGISTERED_WALLACE              0
 
 #define FLAG_DEFEATED_DEOXYS                 0
 #define FLAG_BATTLED_DEOXYS                  0
@@ -1887,7 +1886,7 @@
 #define FLAG_ENABLE_FLANNERY_MATCH_CALL      0
 #define FLAG_ENABLE_WINONA_MATCH_CALL        0
 #define FLAG_ENABLE_TATE_AND_LIZA_MATCH_CALL 0
-#define FLAG_ENABLE_JUAN_MATCH_CALL          0
+#define FLAG_ENABLE_WALLACE_MATCH_CALL       0
 
 #define FLAG_UNUSED_0x1DA                    0 // Unused Flag
 

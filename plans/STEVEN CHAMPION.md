@@ -1,7 +1,7 @@
 # Plano: STEVEN CHAMPION
 
 - **Branch:** `plan/steven-champion`
-- **Status:** planejado
+- **Status:** em andamento
 - **Criado em:** 2026-12-28
 - **Escopo (pode alterar):** descrito em "Objetivo"
 - **Fora de escopo:** descrito em "Objetivo"
@@ -60,7 +60,7 @@ Elite Four, recompensa do Juan, reescrita de Maxie e Archie).
 
 ## Levantamento
 
-**Obrigatório antes de executar. Aprovado pelo usuário em:** _(ainda não)_
+**Obrigatório antes de executar. Aprovado pelo usuário em:** 2026-12-29
 
 Este é um levantamento preliminar, feito por leitura.
 
@@ -169,7 +169,7 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
 
 - [x] 2026-12-28: levantamento preliminar por leitura, comparando com o Emerald Legacy. Nada foi compilado nem testado
 - [x] 2026-12-28: decisões de fluxo respondidas
-- [ ] Levantamento aprovado
+- [x] 2026-12-29: levantamento aprovado
 - [ ] Implementação
 - [ ] Build e `make check`
 - [ ] Teste no emulador
