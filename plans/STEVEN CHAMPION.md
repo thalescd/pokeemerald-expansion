@@ -196,7 +196,8 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
     simulando o gerador de listas). Não compilado
   - [x] 2026-12-29: fase 6, ligação do Steven depois da Liga fala da luta entre os dois. A carta na casa dele ficou como
     está: o Ruby usa quase o mesmo texto, também com Steven campeão. Não compilado
-- [ ] Build das fases 4 a 6 e `make check`
+  - [x] 2026-12-29: build das fases 4 a 6 feito pelo usuário, sem erros aparentes. Nada testado em emulador
+- [ ] `make check`
 - [ ] Teste no emulador
 - [ ] Commits
 - [ ] Merge na `master`
