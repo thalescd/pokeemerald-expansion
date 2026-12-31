@@ -514,5 +514,32 @@
     ],
     "EggMoves": [],
     "TutorMoves": []
+  },
+  "FUECOCO": {
+    "LevelMoves": [],
+    "PreEvoMoves": [],
+    "TMMoves": [
+        "MOVE_ROUND"
+    ],
+    "EggMoves": [],
+    "TutorMoves": []
+  },
+  "CROCALOR": {
+    "LevelMoves": [],
+    "PreEvoMoves": [],
+    "TMMoves": [
+        "MOVE_ROUND"
+    ],
+    "EggMoves": [],
+    "TutorMoves": []
+  },
+  "SKELEDIRGE": {
+    "LevelMoves": [],
+    "PreEvoMoves": [],
+    "TMMoves": [
+        "MOVE_ROUND"
+    ],
+    "EggMoves": [],
+    "TutorMoves": []
   }
 }

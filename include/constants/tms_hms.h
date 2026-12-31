@@ -61,7 +61,7 @@
     F(ELECTROWEB) \
     F(TEMPER_FLARE) \
     F(DUAL_WINGBEAT) \
-    F(POUND) \
+    F(HEX) \
     F(WILL_O_WISP) \
     F(ACROBATICS) \
     F(INCINERATE) \
