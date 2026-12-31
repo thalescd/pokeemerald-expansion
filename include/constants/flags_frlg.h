@@ -1967,7 +1967,7 @@
 #define FLAG_HIDDEN_ITEM_ROUTE_120_RARE_CANDY_2              0
 #define FLAG_HIDDEN_ITEM_ROUTE_120_ZINC                      0
 #define FLAG_HIDDEN_ITEM_ROUTE_120_RARE_CANDY_1              0
-#define FLAG_HIDDEN_ITEM_ROUTE_117_REPEL                     0
+#define FLAG_HIDDEN_ITEM_ROUTE_117_PRISM_SCALE               0
 #define FLAG_HIDDEN_ITEM_ROUTE_121_FULL_HEAL                 0
 #define FLAG_HIDDEN_ITEM_ROUTE_123_HYPER_POTION              0
 #define FLAG_HIDDEN_ITEM_LILYCOVE_CITY_POKE_BALL             0
