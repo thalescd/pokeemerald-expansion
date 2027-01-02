@@ -1,7 +1,7 @@
 # Plano: STEVEN CHAMPION
 
 - **Branch:** `plan/steven-champion`
-- **Status:** em andamento
+- **Status:** concluído (2027-01-02; restam testes de pós-game em "Como testar")
 - **Criado em:** 2026-12-28
 - **Escopo (pode alterar):** descrito em "Objetivo"
 - **Fora de escopo:** descrito em "Objetivo"
@@ -52,6 +52,8 @@ Elite Four, recompensa do Juan, reescrita de Maxie e Archie).
   TM de Liquidation).
 - 2026-12-29: o usuário não pode testar em emulador agora. A implementação segue e os testes ficam anotados em "Como
   testar".
+- 2027-01-02: saves antigos não precisam ser testados neste plano.
+- 2027-01-02: merge na `master` com os itens desmarcados em "Como testar" ainda sem teste no emulador.
 
 ## Como o Legacy resolveu
 
@@ -176,7 +178,7 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
 - [x] 2026-12-28: levantamento preliminar por leitura, comparando com o Emerald Legacy. Nada foi compilado nem testado
 - [x] 2026-12-28: decisões de fluxo respondidas
 - [x] 2026-12-29: levantamento aprovado
-- [ ] Implementação
+- [x] Implementação
   - [x] 2026-12-29: fase 1, entradas de treinador, tabela de revanche e contatos. Times provisórios: Wallace com os do
     Juan, Steven com o de Meteor Falls em níveis 55-58, Lance com o de FireRed. As ligações do Wallace, que eram da
     fase 6, entraram junto. Não compilado
@@ -199,14 +201,18 @@ Rayquaza, o quebra-cabeça de gelo do ginásio e o Battle Frontier.
   - [x] 2026-12-29: build das fases 4 a 6 feito pelo usuário, sem erros aparentes. Nada testado em emulador
   - [x] 2026-12-29: primeira rodada de testes do usuário no emulador, 12 itens passaram e nenhuma falha foi relatada. O
     que não está marcado em "Como testar" continua sem teste
-- [ ] `make check`
-- [ ] Teste no emulador
-- [ ] Commits
-- [ ] Merge na `master`
+  - [x] 2027-01-02: nova rodada de testes do usuário, sem falhas: Waterfall vindo de qualquer lado, placa, Pokémon
+    Center, ginásio, página do Wallace no PokéNav e Meteor Falls. Falta confirmar a entrega do TM com a mochila cheia
+- [x] 2027-01-02: `make check` rodado pelo usuário, sem falhas novas
+- [x] 2027-01-02: itens ainda sem teste (fora a entrega do TM com a mochila cheia) conferidos só por leitura do código,
+  nenhum problema encontrado. Continuam desmarcados em "Como testar"
+- [ ] Teste no emulador: parcial, ver "Como testar"
+- [x] Commits
+- [x] 2027-01-02: merge na `master`
 
 ## Como testar
 
-Marcado = testado pelo usuário no emulador em 2026-12-29. O resto não foi testado ou não foi observado. Marcar conforme for testando.
+Marcado = testado pelo usuário no emulador, em 2026-12-29 ou, onde indicado, em 2027-01-02. O resto não foi testado ou não foi observado. Marcar conforme for testando.
 
 **Sootopolis e Sky Pillar (fase 3)**
 - [x] Steven leva até a Cave of Origin e apresenta Wallace como líder.
@@ -215,16 +221,17 @@ Marcado = testado pelo usuário no emulador em 2026-12-29. O resto não foi test
 - [ ] De volta a Sootopolis durante a crise, a fala do Steven cita a Route 131.
 - [x] Depois do Rayquaza, falar com Maxie e Archie e então com Wallace, vindo de baixo: ele entrega Waterfall, a porta
   abre e ele entra.
-- [ ] O mesmo, vindo da esquerda e da direita.
+- [x] O mesmo, vindo da esquerda e da direita (2027-01-02).
 - [x] Steven, do lado de fora, diz que Wallace espera lá dentro.
 - [x] Entrar no Pokémon Center e sair: Wallace não reaparece do lado de fora.
-- [ ] Placa do ginásio, Pokémon Center, House3 e o boato em Mossdeep falam de Wallace.
+- [x] Placa do ginásio e Pokémon Center falam de Wallace (2027-01-02).
+- [ ] House3 e o boato em Mossdeep falam de Wallace.
 
 **Ginásio (fase 2)**
-- [ ] Guia, treinadoras e estátua citam Wallace, antes e depois da vitória.
-- [x] Vencer Wallace: insígnia, TM03 e contato no PokéNav. O usuário não reparou no nome do golpe; no código o TM03 é
-  Liquidation.
-- [ ] Página de detalhes do Wallace no PokéNav.
+- [x] Guia, treinadoras e estátua citam Wallace, antes e depois da vitória (2027-01-02).
+- [x] Vencer Wallace: insígnia, TM03 e contato no PokéNav. O TM03 entregue é Liquidation (confirmado em
+  2027-01-02).
+- [x] Página de detalhes do Wallace no PokéNav (2027-01-02).
 - [ ] Repetir a entrega do TM com a mochila cheia.
 
 **Meteor Falls (fase 5)**
@@ -232,10 +239,10 @@ Marcado = testado pelo usuário no emulador em 2026-12-29. O resto não foi test
 - [x] O sprite do Lance aparece com as cores certas, no mapa e na batalha.
 - [x] Vencer Lance: ele oferece Draco Meteor logo em seguida.
 - [x] Recusar, falar de novo e ensinar. Repetir com um segundo Pokémon.
-- [ ] Podem aprender: Ampharos, Sceptile Mega, Charizard Mega X e um dragão comum.
-- [ ] Não podem: Sceptile e Charizard comuns, e um Pokémon que não é dragão.
-- [ ] Sceptile Mega e Charizard Mega X continuam aprendendo os TMs de antes.
-- [ ] A cena da Team Magma em Meteor Falls funciona como antes, com a entrada nova já aberta.
+- [x] Podem aprender: Ampharos, Sceptile Mega, Charizard Mega X e um dragão comum (2027-01-02).
+- [x] Não podem: Sceptile e Charizard comuns, e um Pokémon que não é dragão (2027-01-02).
+- [x] Sceptile Mega e Charizard Mega X continuam aprendendo os TMs de antes (2027-01-02).
+- [x] A cena da Team Magma em Meteor Falls funciona como antes, com a entrada nova já aberta (2027-01-02).
 
 **Liga (fase 4)**
 - [x] A sala do campeão está nas cores do Steven, e as quatro salas da Elite Four não mudaram.
@@ -249,9 +256,9 @@ Marcado = testado pelo usuário no emulador em 2026-12-29. O resto não foi test
 - [ ] Wallace liga, aceita revanche e a revanche em dupla funciona.
 - [ ] Juan não aparece em lugar nenhum.
 
-**Saves antigos**
-- [ ] Save que já venceu a Liga: ginásio, Liga e contatos corretos.
-- [ ] Save que já tinha vencido Steven em Meteor Falls: a flag é a mesma, então Lance conta como vencido e já ensina
+**Saves antigos** (dispensado pelo usuário em 2027-01-02, não testado)
+- Save que já venceu a Liga: ginásio, Liga e contatos corretos.
+- Save que já tinha vencido Steven em Meteor Falls: a flag é a mesma, então Lance conta como vencido e já ensina
   Draco Meteor sem lutar. Isso é esperado.
 
 **Observação:** a lista das duas Megas é uma cópia da lista da forma comum. Golpe novo dado ao Sceptile ou ao Charizard
