@@ -116,24 +116,13 @@ SootopolisCity_EventScript_SetOutsideGymObjPos::
 	setobjectxyperm LOCALID_SOOTOPOLIS_STEVEN, 29, 33
 	setobjectxyperm LOCALID_SOOTOPOLIS_MAXIE, 33, 35
 	setobjectxyperm LOCALID_SOOTOPOLIS_ARCHIE, 34, 35
-	call_if_eq VAR_SOOTOPOLIS_WALLACE_STATE, 0, SootopolisCity_EventScript_SetWallaceMiddle
-	call_if_eq VAR_SOOTOPOLIS_WALLACE_STATE, 1, SootopolisCity_EventScript_SetWallaceRight
-	call_if_eq VAR_SOOTOPOLIS_WALLACE_STATE, 2, SootopolisCity_EventScript_SetWallaceLeft
-	return
-
-SootopolisCity_EventScript_SetWallaceMiddle::
 	setobjectxyperm LOCALID_SOOTOPOLIS_WALLACE, 31, 33
-	setobjectmovementtype LOCALID_SOOTOPOLIS_WALLACE, MOVEMENT_TYPE_FACE_DOWN
+	call_if_set FLAG_RECEIVED_HM_WATERFALL, SootopolisCity_EventScript_HideWallace
 	return
 
-SootopolisCity_EventScript_SetWallaceRight::
-	setobjectxyperm LOCALID_SOOTOPOLIS_WALLACE, 32, 33
-	setobjectmovementtype LOCALID_SOOTOPOLIS_WALLACE, MOVEMENT_TYPE_FACE_DOWN
-	return
-
-SootopolisCity_EventScript_SetWallaceLeft::
-	setobjectxyperm LOCALID_SOOTOPOLIS_WALLACE, 30, 33
-	setobjectmovementtype LOCALID_SOOTOPOLIS_WALLACE, MOVEMENT_TYPE_FACE_DOWN
+@ Wallace is waiting inside the gym. Needed for saves made when he used to stay outside
+SootopolisCity_EventScript_HideWallace::
+	setflag FLAG_HIDE_SOOTOPOLIS_CITY_WALLACE
 	return
 
 SootopolisCity_EventScript_SetExpertBlockCaveEntrance::
@@ -875,6 +864,7 @@ SootopolisCity_EventScript_Steven::
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 2, SootopolisCity_EventScript_StevenHelpWallace
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 3, SootopolisCity_EventScript_StevenHelpedWallace
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 4, SootopolisCity_EventScript_StevenHelpedWallace
+	goto_if_set FLAG_RECEIVED_HM_WATERFALL, SootopolisCity_EventScript_StevenWallaceIsWaiting
 	goto_if_set FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_StevenMaxieArchieLeft
 	msgbox SootopolisCity_Text_SoThatsRayquaza, MSGBOX_DEFAULT
 	releaseall
@@ -882,6 +872,11 @@ SootopolisCity_EventScript_Steven::
 
 SootopolisCity_EventScript_StevenHelpWallace::
 	msgbox SootopolisCity_Text_KnowWhatsNeededToHelpHim, MSGBOX_DEFAULT
+	releaseall
+	end
+
+SootopolisCity_EventScript_StevenWallaceIsWaiting::
+	msgbox SootopolisCity_Text_WeOweItAllToYou, MSGBOX_DEFAULT
 	releaseall
 	end
 
@@ -1274,7 +1269,6 @@ SootopolisCity_EventScript_Wallace::
 	lock
 	faceplayer
 	goto_if_eq VAR_SOOTOPOLIS_CITY_STATE, 4, SootopolisCity_EventScript_GoToSkyPillar
-	goto_if_set FLAG_RECEIVED_HM_WATERFALL, SootopolisCity_EventScript_GoToGym
 	goto_if_set FLAG_SOOTOPOLIS_ARCHIE_MAXIE_LEAVE, SootopolisCity_EventScript_GiveWaterfall
 	msgbox SootopolisCity_Text_AquaMagmaDidntMeanHarm, MSGBOX_DEFAULT
 	release
@@ -1286,44 +1280,23 @@ SootopolisCity_EventScript_GiveWaterfall::
 	setflag FLAG_RECEIVED_HM_WATERFALL
 	msgbox SootopolisCity_Text_ExplainWaterfallGoToGym, MSGBOX_DEFAULT
 	closemessage
-	call_if_eq VAR_FACING, DIR_NORTH, SootopolisCity_EventScript_WallaceMoveFromGym
-	call_if_eq VAR_FACING, DIR_EAST, SootopolisCity_EventScript_WallaceMoveFromGym
-	call_if_eq VAR_FACING, DIR_WEST, SootopolisCity_EventScript_WallaceMoveFromGymWest
+	opendoor 31, 32
+	waitdooranim
+	applymovement LOCALID_SOOTOPOLIS_WALLACE, SootopolisCity_Movement_WallaceEnterGym
+	waitmovement 0
+	removeobject LOCALID_SOOTOPOLIS_WALLACE
+	closedoor 31, 32
+	waitdooranim
 	release
 	end
-
-SootopolisCity_EventScript_WallaceMoveFromGym::
-	applymovement LOCALID_SOOTOPOLIS_WALLACE, SootopolisCity_Movement_WallaceMoveFromGym
-	waitmovement 0
-	copyobjectxytoperm LOCALID_SOOTOPOLIS_WALLACE
-	setvar VAR_SOOTOPOLIS_WALLACE_STATE, 1
-	return
-
-SootopolisCity_EventScript_WallaceMoveFromGymWest::
-	applymovement LOCALID_SOOTOPOLIS_WALLACE, SootopolisCity_Movement_WallaceMoveFromGymWest
-	waitmovement 0
-	copyobjectxytoperm LOCALID_SOOTOPOLIS_WALLACE
-	setvar VAR_SOOTOPOLIS_WALLACE_STATE, 2
-	return
 
 SootopolisCity_EventScript_GoToSkyPillar::
 	msgbox SootopolisCity_Text_HaventYouScaledSkyPillar, MSGBOX_DEFAULT
 	release
 	end
 
-SootopolisCity_EventScript_GoToGym::
-	msgbox SootopolisCity_Text_DazzledByMentor, MSGBOX_DEFAULT
-	release
-	end
-
-SootopolisCity_Movement_WallaceMoveFromGym:
-	walk_right
-	walk_in_place_faster_down
-	step_end
-
-SootopolisCity_Movement_WallaceMoveFromGymWest:
-	walk_left
-	walk_in_place_faster_down
+SootopolisCity_Movement_WallaceEnterGym:
+	walk_up
 	step_end
 
 SootopolisCity_EventScript_Maxie::
@@ -1380,9 +1353,8 @@ SootopolisCity_Movement_DestroyTask::
 
 SootopolisCity_Text_GymSign:
 	.string "SOOTOPOLIS CITY POKéMON GYM\n"
-	.string "LEADER: JUAN\p"
-	.string "“The GYM LEADER with the beauty\n"
-	.string "of pure water!”$"
+	.string "LEADER: WALLACE\p"
+	.string "“Artist, and lover of WATER.”$"
 
 SootopolisCity_Text_CitySign:
 	.string "SOOTOPOLIS CITY\p"
@@ -1632,8 +1604,8 @@ SootopolisCity_Text_DoesThisMakeYourFearPokemon:
 
 SootopolisCity_Text_HereWereAreHelpWallace:
 	.string "STEVEN: Okay, here we are!\p"
-	.string "Inside here you'll find someone named\n"
-	.string "WALLACE.\p"
+	.string "Inside here you'll find WALLACE, the\n"
+	.string "GYM LEADER of this city.\p"
 	.string "I think you have what's needed to\n"
 	.string "help him…$"
 
@@ -1643,8 +1615,10 @@ SootopolisCity_Text_KnowWhatsNeededToHelpHim:
 
 SootopolisCity_Text_NeverBeenToSkyPillar:
 	.string "STEVEN: The SKY PILLAR…\p"
-	.string "I've never been there.\n"
-	.string "I wonder where it could be?$"
+	.string "WALLACE says that it stands near\n"
+	.string "ROUTE 131. I've never been inside.\p"
+	.string "I'll stay and watch over the city.\n"
+	.string "Please, {PLAYER}{KUN}. Find RAYQUAZA.$"
 
 SootopolisCity_Text_SoThatsRayquaza:
 	.string "STEVEN: So that's RAYQUAZA…\p"
@@ -1656,6 +1630,18 @@ SootopolisCity_Text_MaxieArchieLeft:
 	.string "ARCHIE have gone away somewhere.\p"
 	.string "Perhaps they've gone to MT. PYRE to\n"
 	.string "return those ORBS…$"
+
+SootopolisCity_Text_WeOweItAllToYou:
+	.string "STEVEN: {PLAYER}{KUN}, we owe it all to you.\p"
+	.string "The sky above SOOTOPOLIS has returned\n"
+	.string "to normal. For that, WALLACE sends his\l"
+	.string "thanks, too.\p"
+	.string "And, that same WALLACE is waiting for\n"
+	.string "you inside.\p"
+	.string "He's strong.\n"
+	.string "But the way you are now, you should be\l"
+	.string "on equal footing with him.\p"
+	.string "Give it your best shot.$"
 
 SootopolisCity_Text_HaventYouScaledSkyPillar:
 	.string "WALLACE: Oh?\n"
@@ -1689,12 +1675,8 @@ SootopolisCity_Text_ExplainWaterfallGoToGym:
 	.string "force its way up waterfalls.\p"
 	.string "And where does one get the RAIN BADGE?\n"
 	.string "You know, don't you?\p"
-	.string "That's right! You have to beat\n"
-	.string "the SOOTOPOLIS GYM LEADER.\p"
+	.string "That's right! You have to beat the\n"
+	.string "SOOTOPOLIS GYM LEADER. That is, me!\p"
+	.string "I shall await you inside the GYM.\p"
 	.string "When you're all set to go, step through\n"
-	.string "that door.$"
-
-SootopolisCity_Text_DazzledByMentor:
-	.string "WALLACE: I'm sure that you will be\n"
-	.string "dazzled by my mentor's breathtakingly\l"
-	.string "elegant battle style.$"
+	.string "this door.$"

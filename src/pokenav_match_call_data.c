@@ -473,19 +473,19 @@ static const struct MatchCallStructTrainer sTateLizaMatchCallHeader =
     }
 };
 
-static const struct MatchCallStructTrainer sJuanMatchCallHeader =
+static const struct MatchCallStructTrainer sWallaceMatchCallHeader =
 {
     .type = MC_TYPE_LEADER,
     .mapSec = MAPSEC_SOOTOPOLIS_CITY,
-    .flag = FLAG_ENABLE_JUAN_MATCH_CALL,
-    .rematchTableIdx = REMATCH_JUAN,
-    .desc = COMPOUND_STRING("DANDY CHARM"),
+    .flag = FLAG_ENABLE_WALLACE_MATCH_CALL,
+    .rematchTableIdx = REMATCH_WALLACE,
+    .desc = COMPOUND_STRING("WATER ARTIST"),
     .name = NULL,
     .textData = (const match_call_text_data_t[]) {
-        { MatchCall_Text_Juan_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
-        { MatchCall_Text_Juan_PreparingPostGame, ALWAYS_AVAILABLE,    NO_FLAG_TO_SET },
-        { MatchCall_Text_Juan_RematchReady,      ALWAYS_AVAILABLE,    NO_FLAG_TO_SET },
-        { MatchCall_Text_Juan_PostRematch,       FLAG_SYS_GAME_CLEAR, NO_FLAG_TO_SET },
+        { MatchCall_Text_Wallace_Preparing,         REMATCH_CALL_START,  NO_FLAG_TO_SET },
+        { MatchCall_Text_Wallace_PreparingPostGame, ALWAYS_AVAILABLE,    NO_FLAG_TO_SET },
+        { MatchCall_Text_Wallace_RematchReady,      ALWAYS_AVAILABLE,    NO_FLAG_TO_SET },
+        { MatchCall_Text_Wallace_PostRematch,       FLAG_SYS_GAME_CLEAR, NO_FLAG_TO_SET },
         MATCH_CALL_TEXT_END
     }
 };
@@ -548,20 +548,6 @@ static const struct MatchCallStructTrainer sDrakeMatchCallHeader =
     }
 };
 
-static const struct MatchCallStructTrainer sWallaceMatchCallHeader =
-{
-    .type = MC_TYPE_LEADER,
-    .mapSec = MAPSEC_EVER_GRANDE_CITY,
-    .flag = FLAG_REGISTERED_WALLACE,
-    .rematchTableIdx = REMATCH_WALLACE,
-    .desc = COMPOUND_STRING("CHAMPION"),
-    .name = NULL,
-    .textData = (const match_call_text_data_t[]) {
-        { MatchCall_Text_Wallace, ALWAYS_AVAILABLE, NO_FLAG_TO_SET },
-        MATCH_CALL_TEXT_END
-    }
-};
-
 static const match_call_t sMatchCallHeaders[] = {
     [MC_HEADER_MR_STONE]   = {.npc    = &sMrStoneMatchCallHeader},
     [MC_HEADER_PROF_BIRCH] = {.birch  = &sProfBirchMatchCallHeader},
@@ -578,12 +564,11 @@ static const match_call_t sMatchCallHeaders[] = {
     [MC_HEADER_FLANNERY]   = {.leader = &sFlanneryMatchCallHeader},
     [MC_HEADER_WINONA]     = {.leader = &sWinonaMatchCallHeader},
     [MC_HEADER_TATE_LIZA]  = {.leader = &sTateLizaMatchCallHeader},
-    [MC_HEADER_JUAN]       = {.leader = &sJuanMatchCallHeader},
+    [MC_HEADER_WALLACE]    = {.leader = &sWallaceMatchCallHeader},
     [MC_HEADER_SIDNEY]     = {.leader = &sSidneyMatchCallHeader},
     [MC_HEADER_PHOEBE]     = {.leader = &sPhoebeMatchCallHeader},
     [MC_HEADER_GLACIA]     = {.leader = &sGlaciaMatchCallHeader},
-    [MC_HEADER_DRAKE]      = {.leader = &sDrakeMatchCallHeader},
-    [MC_HEADER_WALLACE]    = {.leader = &sWallaceMatchCallHeader}
+    [MC_HEADER_DRAKE]      = {.leader = &sDrakeMatchCallHeader}
 };
 
 static bool32 (*const sMatchCallGetEnabledFuncs[])(match_call_t) = {

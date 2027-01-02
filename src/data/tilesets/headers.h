@@ -657,6 +657,17 @@ const struct Tileset gTileset_EliteFour =
     .callback = InitTilesetAnim_EliteFour,
 };
 
+const struct Tileset gTileset_EliteFourSteven =
+{
+    .isCompressed = TRUE,
+    .isSecondary = TRUE,
+    .tiles = gTilesetTiles_EliteFour,
+    .palettes = gTilesetPalettes_EliteFourSteven,
+    .metatiles = gMetatiles_EliteFour,
+    .metatileAttributes = gMetatileAttributes_EliteFour,
+    .callback = InitTilesetAnim_EliteFour,
+};
+
 const struct Tileset gTileset_BattleFrontier =
 {
     .isCompressed = TRUE,
